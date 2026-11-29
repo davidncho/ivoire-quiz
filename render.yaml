@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ivoire-quiz
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /sante
+    envVars:
+      - key: ADMIN_MOT_DE_PASSE
+        sync: false

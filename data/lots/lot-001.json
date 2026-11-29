@@ -1,0 +1,3771 @@
+{
+ "lot": "lot-001",
+ "description": "Premier lot rédigé à la main",
+ "questions": [
+  {
+   "id": "CI-L001-0001",
+   "theme": "histoire",
+   "difficulte": 1,
+   "question": "En quelle année la Côte d'Ivoire est-elle devenue indépendante ?",
+   "choix": [
+    "1960",
+    "1958",
+    "1962",
+    "1957"
+   ],
+   "bonne": "1960",
+   "explication": "L'indépendance est proclamée le 7 août 1960.",
+   "source": "https://fr.wikipedia.org/wiki/Histoire_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0002",
+   "theme": "histoire",
+   "difficulte": 1,
+   "question": "Qui fut le premier président de la Côte d'Ivoire ?",
+   "choix": [
+    "Félix Houphouët-Boigny",
+    "Henri Konan Bédié",
+    "Robert Guéï",
+    "Philippe Yacé"
+   ],
+   "bonne": "Félix Houphouët-Boigny",
+   "explication": "Houphouët-Boigny dirige le pays de 1960 à sa mort en 1993.",
+   "source": "https://fr.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  },
+  {
+   "id": "CI-L001-0003",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "En quelle année est mort Félix Houphouët-Boigny ?",
+   "choix": [
+    "1993",
+    "1990",
+    "1995",
+    "1999"
+   ],
+   "bonne": "1993",
+   "explication": "Il meurt le 7 décembre 1993 après 33 ans au pouvoir.",
+   "source": "https://fr.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  },
+  {
+   "id": "CI-L001-0004",
+   "theme": "histoire",
+   "difficulte": 1,
+   "question": "Depuis 1983, quelle ville est la capitale politique officielle ?",
+   "choix": [
+    "Yamoussoukro",
+    "Abidjan",
+    "Bouaké",
+    "Grand-Bassam"
+   ],
+   "bonne": "Yamoussoukro",
+   "explication": "Yamoussoukro devient capitale en 1983 ; Abidjan reste la capitale économique.",
+   "source": "https://fr.wikipedia.org/wiki/Yamoussoukro"
+  },
+  {
+   "id": "CI-L001-0005",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Quelle ville fut la première capitale de la colonie, en 1893 ?",
+   "choix": [
+    "Grand-Bassam",
+    "Bingerville",
+    "Abidjan",
+    "Assinie"
+   ],
+   "bonne": "Grand-Bassam",
+   "explication": "Grand-Bassam est la capitale de 1893 à 1900, jusqu'à une épidémie de fièvre jaune.",
+   "source": "https://fr.wikipedia.org/wiki/Grand-Bassam"
+  },
+  {
+   "id": "CI-L001-0006",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Après Grand-Bassam, quelle ville devient capitale coloniale en 1900 ?",
+   "choix": [
+    "Bingerville",
+    "Abidjan",
+    "Dabou",
+    "Jacqueville"
+   ],
+   "bonne": "Bingerville",
+   "explication": "Bingerville est capitale de 1900 à 1934, avant Abidjan.",
+   "source": "https://fr.wikipedia.org/wiki/Bingerville"
+  },
+  {
+   "id": "CI-L001-0007",
+   "theme": "histoire",
+   "difficulte": 3,
+   "question": "En quelle année Abidjan devient-elle capitale de la colonie ?",
+   "choix": [
+    "1934",
+    "1920",
+    "1945",
+    "1960"
+   ],
+   "bonne": "1934",
+   "explication": "Abidjan succède à Bingerville comme capitale en 1934.",
+   "source": "https://fr.wikipedia.org/wiki/Abidjan"
+  },
+  {
+   "id": "CI-L001-0008",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "En quelle année la Côte d'Ivoire devient-elle une colonie française ?",
+   "choix": [
+    "1893",
+    "1885",
+    "1904",
+    "1912"
+   ],
+   "bonne": "1893",
+   "explication": "La colonie de Côte d'Ivoire est créée par décret le 10 mars 1893.",
+   "source": "https://fr.wikipedia.org/wiki/Histoire_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0009",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Quel parti Houphouët-Boigny fonde-t-il en 1946 ?",
+   "choix": [
+    "Le PDCI",
+    "Le FPI",
+    "Le RDR",
+    "L'UDPCI"
+   ],
+   "bonne": "Le PDCI",
+   "explication": "Le Parti démocratique de Côte d'Ivoire est fondé en avril 1946.",
+   "source": "https://fr.wikipedia.org/wiki/Parti_démocratique_de_Côte_d'Ivoire_-_Rassemblement_démocratique_africain"
+  },
+  {
+   "id": "CI-L001-0010",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Quelle loi de 1946 abolit le travail forcé dans les colonies françaises ?",
+   "choix": [
+    "La loi Houphouët-Boigny",
+    "La loi Lamine Guèye",
+    "La loi-cadre Defferre",
+    "La loi Senghor"
+   ],
+   "bonne": "La loi Houphouët-Boigny",
+   "explication": "Portée par le député Houphouët-Boigny, elle est votée le 11 avril 1946.",
+   "source": "https://fr.wikipedia.org/wiki/Loi_Houphouët-Boigny"
+  },
+  {
+   "id": "CI-L001-0011",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Qui prend le pouvoir lors du coup d'État de décembre 1999 ?",
+   "choix": [
+    "Robert Guéï",
+    "Laurent Gbagbo",
+    "Guillaume Soro",
+    "Alassane Ouattara"
+   ],
+   "bonne": "Robert Guéï",
+   "explication": "Le général Guéï renverse Henri Konan Bédié le 24 décembre 1999.",
+   "source": "https://fr.wikipedia.org/wiki/Robert_Guéï"
+  },
+  {
+   "id": "CI-L001-0012",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Qui devient président de la République en octobre 2000 ?",
+   "choix": [
+    "Laurent Gbagbo",
+    "Robert Guéï",
+    "Alassane Ouattara",
+    "Henri Konan Bédié"
+   ],
+   "bonne": "Laurent Gbagbo",
+   "explication": "Laurent Gbagbo est président de 2000 à 2011.",
+   "source": "https://fr.wikipedia.org/wiki/Laurent_Gbagbo"
+  },
+  {
+   "id": "CI-L001-0013",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Qui succède à Houphouët-Boigny à la présidence en 1993 ?",
+   "choix": [
+    "Henri Konan Bédié",
+    "Alassane Ouattara",
+    "Robert Guéï",
+    "Philippe Yacé"
+   ],
+   "bonne": "Henri Konan Bédié",
+   "explication": "Président de l'Assemblée nationale, Bédié lui succède selon la Constitution.",
+   "source": "https://fr.wikipedia.org/wiki/Henri_Konan_Bédié"
+  },
+  {
+   "id": "CI-L001-0014",
+   "theme": "histoire",
+   "difficulte": 3,
+   "question": "Qui fut Premier ministre d'Houphouët-Boigny de 1990 à 1993 ?",
+   "choix": [
+    "Alassane Ouattara",
+    "Charles Konan Banny",
+    "Seydou Diarra",
+    "Pascal Affi N'Guessan"
+   ],
+   "bonne": "Alassane Ouattara",
+   "explication": "Il est nommé Premier ministre en novembre 1990.",
+   "source": "https://fr.wikipedia.org/wiki/Alassane_Ouattara"
+  },
+  {
+   "id": "CI-L001-0015",
+   "theme": "histoire",
+   "difficulte": 1,
+   "question": "En quelle année a lieu la présidentielle à l'origine de la crise post-électorale ?",
+   "choix": [
+    "2010",
+    "2005",
+    "2008",
+    "2015"
+   ],
+   "bonne": "2010",
+   "explication": "Le second tour de novembre 2010 débouche sur la crise de 2010-2011.",
+   "source": "https://fr.wikipedia.org/wiki/Crise_ivoirienne_de_2010-2011"
+  },
+  {
+   "id": "CI-L001-0016",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Dans quel pays ont été signés les accords de Linas-Marcoussis (2003) ?",
+   "choix": [
+    "France",
+    "Burkina Faso",
+    "Ghana",
+    "Togo"
+   ],
+   "bonne": "France",
+   "explication": "Ils sont signés en janvier 2003 à Linas-Marcoussis, en région parisienne.",
+   "source": "https://fr.wikipedia.org/wiki/Accords_de_Linas-Marcoussis"
+  },
+  {
+   "id": "CI-L001-0017",
+   "theme": "histoire",
+   "difficulte": 3,
+   "question": "Dans quelle ville est signé l'accord politique de mars 2007 ?",
+   "choix": [
+    "Ouagadougou",
+    "Accra",
+    "Lomé",
+    "Pretoria"
+   ],
+   "bonne": "Ouagadougou",
+   "explication": "L'accord de Ouagadougou rapproche Laurent Gbagbo et Guillaume Soro.",
+   "source": "https://fr.wikipedia.org/wiki/Accord_politique_de_Ouagadougou"
+  },
+  {
+   "id": "CI-L001-0018",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "En quelle année débute la rébellion qui coupe le pays en deux ?",
+   "choix": [
+    "2002",
+    "1999",
+    "2004",
+    "2000"
+   ],
+   "bonne": "2002",
+   "explication": "La tentative de coup d'État du 19 septembre 2002 lance la crise politico-militaire.",
+   "source": "https://fr.wikipedia.org/wiki/Crise_politico-militaire_en_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0019",
+   "theme": "histoire",
+   "difficulte": 3,
+   "question": "Quel royaume du nord fut un grand centre commercial dioula au XVIIIe siècle ?",
+   "choix": [
+    "Le royaume de Kong",
+    "Le royaume de Ségou",
+    "Le royaume d'Abomey",
+    "Le royaume du Kaarta"
+   ],
+   "bonne": "Le royaume de Kong",
+   "explication": "Kong prospère grâce au commerce caravanier et à l'enseignement islamique.",
+   "source": "https://fr.wikipedia.org/wiki/Royaume_de_Kong"
+  },
+  {
+   "id": "CI-L001-0020",
+   "theme": "histoire",
+   "difficulte": 3,
+   "question": "Quel chef de guerre détruit la ville de Kong en 1897 ?",
+   "choix": [
+    "Samory Touré",
+    "El Hadj Omar",
+    "Béhanzin",
+    "Rabah"
+   ],
+   "bonne": "Samory Touré",
+   "explication": "Samory Touré, en lutte contre les Français, rase Kong en 1897.",
+   "source": "https://fr.wikipedia.org/wiki/Samory_Touré"
+  },
+  {
+   "id": "CI-L001-0021",
+   "theme": "histoire",
+   "difficulte": 1,
+   "question": "Selon la tradition, quelle reine a conduit les Baoulé vers leur territoire ?",
+   "choix": [
+    "Abla Pokou",
+    "Yaa Asantewaa",
+    "Nzinga",
+    "Amina"
+   ],
+   "bonne": "Abla Pokou",
+   "explication": "La légende raconte qu'elle sacrifie son fils pour traverser le fleuve.",
+   "source": "https://fr.wikipedia.org/wiki/Abla_Pokou"
+  },
+  {
+   "id": "CI-L001-0022",
+   "theme": "histoire",
+   "difficulte": 3,
+   "question": "Dans la légende d'Abla Pokou, quel fleuve les Baoulé traversent-ils ?",
+   "choix": [
+    "La Comoé",
+    "Le Bandama",
+    "Le Sassandra",
+    "Le Cavally"
+   ],
+   "bonne": "La Comoé",
+   "explication": "Selon la version la plus répandue du récit, il s'agit de la Comoé.",
+   "source": "https://fr.wikipedia.org/wiki/Abla_Pokou"
+  },
+  {
+   "id": "CI-L001-0023",
+   "theme": "histoire",
+   "difficulte": 1,
+   "question": "Quelle est la ville natale de Félix Houphouët-Boigny ?",
+   "choix": [
+    "Yamoussoukro",
+    "Daoukro",
+    "Gagnoa",
+    "Bouaflé"
+   ],
+   "bonne": "Yamoussoukro",
+   "explication": "Il naît à N'Gokro, village devenu Yamoussoukro.",
+   "source": "https://fr.wikipedia.org/wiki/Félix_Houphouët-Boigny"
+  },
+  {
+   "id": "CI-L001-0024",
+   "theme": "histoire",
+   "difficulte": 3,
+   "question": "Laurent Gbagbo est originaire de Mama, près de quelle ville ?",
+   "choix": [
+    "Gagnoa",
+    "Daloa",
+    "Soubré",
+    "Man"
+   ],
+   "bonne": "Gagnoa",
+   "explication": "Mama se trouve dans la région du Gôh, près de Gagnoa.",
+   "source": "https://fr.wikipedia.org/wiki/Laurent_Gbagbo"
+  },
+  {
+   "id": "CI-L001-0025",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Bingerville porte le nom de quel explorateur, premier gouverneur ?",
+   "choix": [
+    "Louis-Gustave Binger",
+    "Savorgnan de Brazza",
+    "Louis Faidherbe",
+    "Marcel Treich-Laplène"
+   ],
+   "bonne": "Louis-Gustave Binger",
+   "explication": "Binger est le premier gouverneur de la colonie (1893).",
+   "source": "https://fr.wikipedia.org/wiki/Louis-Gustave_Binger"
+  },
+  {
+   "id": "CI-L001-0026",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "En quelle année la Constitution de la IIIe République est-elle adoptée ?",
+   "choix": [
+    "2016",
+    "2000",
+    "2010",
+    "2020"
+   ],
+   "bonne": "2016",
+   "explication": "Elle est adoptée par référendum le 30 octobre 2016.",
+   "source": "https://fr.wikipedia.org/wiki/Constitution_ivoirienne_de_2016"
+  },
+  {
+   "id": "CI-L001-0027",
+   "theme": "histoire",
+   "difficulte": 1,
+   "question": "Quel est le nom de l'hymne national ivoirien ?",
+   "choix": [
+    "L'Abidjanaise",
+    "La Congolaise",
+    "La Nigérienne",
+    "La Tchadienne"
+   ],
+   "bonne": "L'Abidjanaise",
+   "explication": "L'Abidjanaise est l'hymne depuis 1960.",
+   "source": "https://fr.wikipedia.org/wiki/L'Abidjanaise"
+  },
+  {
+   "id": "CI-L001-0028",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Quelle est la devise de la Côte d'Ivoire ?",
+   "choix": [
+    "Union – Discipline – Travail",
+    "Unité – Progrès – Justice",
+    "Paix – Travail – Patrie",
+    "Fraternité – Justice – Travail"
+   ],
+   "bonne": "Union – Discipline – Travail",
+   "explication": "La devise figure dans la Constitution.",
+   "source": "https://fr.wikipedia.org/wiki/Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0029",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Quelle couleur est placée côté mât sur le drapeau ivoirien ?",
+   "choix": [
+    "Orange",
+    "Vert",
+    "Blanc",
+    "Rouge"
+   ],
+   "bonne": "Orange",
+   "explication": "Le drapeau aligne orange, blanc et vert en bandes verticales.",
+   "source": "https://fr.wikipedia.org/wiki/Drapeau_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0030",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "En quelle année Alassane Ouattara prend-il officiellement ses fonctions ?",
+   "choix": [
+    "2011",
+    "2010",
+    "2012",
+    "2015"
+   ],
+   "bonne": "2011",
+   "explication": "Élu fin 2010, il est investi en mai 2011 après la crise.",
+   "source": "https://fr.wikipedia.org/wiki/Alassane_Ouattara"
+  },
+  {
+   "id": "CI-L001-0031",
+   "theme": "histoire",
+   "difficulte": 2,
+   "question": "Qui était secrétaire général des Forces nouvelles ?",
+   "choix": [
+    "Guillaume Soro",
+    "Charles Blé Goudé",
+    "Robert Guéï",
+    "Pascal Affi N'Guessan"
+   ],
+   "bonne": "Guillaume Soro",
+   "explication": "Guillaume Soro dirige la rébellion avant de devenir Premier ministre en 2007.",
+   "source": "https://fr.wikipedia.org/wiki/Guillaume_Soro"
+  },
+  {
+   "id": "CI-L001-0032",
+   "theme": "histoire",
+   "difficulte": 3,
+   "question": "En 1949, des femmes marchent vers la prison de quelle ville ?",
+   "choix": [
+    "Grand-Bassam",
+    "Abidjan",
+    "Bouaké",
+    "Dimbokro"
+   ],
+   "bonne": "Grand-Bassam",
+   "explication": "Elles réclament la libération de militants du RDA emprisonnés à Grand-Bassam.",
+   "source": "https://fr.wikipedia.org/wiki/Grand-Bassam"
+  },
+  {
+   "id": "CI-L001-0033",
+   "theme": "geographie",
+   "difficulte": 1,
+   "question": "Combien de pays ont une frontière terrestre avec la Côte d'Ivoire ?",
+   "choix": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "bonne": "5",
+   "explication": "Liberia, Guinée, Mali, Burkina Faso et Ghana.",
+   "source": "https://fr.wikipedia.org/wiki/Géographie_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0034",
+   "theme": "geographie",
+   "difficulte": 1,
+   "question": "Lequel de ces pays n'a pas de frontière avec la Côte d'Ivoire ?",
+   "choix": [
+    "Togo",
+    "Ghana",
+    "Liberia",
+    "Mali"
+   ],
+   "bonne": "Togo",
+   "explication": "Le Togo est séparé de la Côte d'Ivoire par le Ghana.",
+   "source": "https://fr.wikipedia.org/wiki/Géographie_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0035",
+   "theme": "geographie",
+   "difficulte": 1,
+   "question": "Sur quel golfe s'ouvre la côte ivoirienne ?",
+   "choix": [
+    "Le golfe de Guinée",
+    "Le golfe d'Aden",
+    "Le golfe de Syrte",
+    "Le golfe Persique"
+   ],
+   "bonne": "Le golfe de Guinée",
+   "explication": "La façade maritime ivoirienne borde le golfe de Guinée, sur l'Atlantique.",
+   "source": "https://fr.wikipedia.org/wiki/Géographie_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0036",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quel est le point culminant de la Côte d'Ivoire ?",
+   "choix": [
+    "Le mont Nimba",
+    "Le mont Tonkoui",
+    "Le mont Sangbé",
+    "Le mont Péko"
+   ],
+   "bonne": "Le mont Nimba",
+   "explication": "Le mont Nimba culmine à 1 752 m, à la frontière guinéo-libérienne.",
+   "source": "https://fr.wikipedia.org/wiki/Mont_Nimba"
+  },
+  {
+   "id": "CI-L001-0037",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Le mont Nimba est à la frontière de la Guinée et de quel autre pays ?",
+   "choix": [
+    "Le Liberia",
+    "Le Ghana",
+    "Le Mali",
+    "Le Burkina Faso"
+   ],
+   "bonne": "Le Liberia",
+   "explication": "Le massif est partagé entre Côte d'Ivoire, Guinée et Liberia.",
+   "source": "https://fr.wikipedia.org/wiki/Mont_Nimba"
+  },
+  {
+   "id": "CI-L001-0038",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quel est le plus long fleuve entièrement ivoirien ?",
+   "choix": [
+    "Le Bandama",
+    "La Comoé",
+    "Le Sassandra",
+    "Le Cavally"
+   ],
+   "bonne": "Le Bandama",
+   "explication": "Le Bandama coule du nord au sud sur environ 1 050 km.",
+   "source": "https://fr.wikipedia.org/wiki/Bandama"
+  },
+  {
+   "id": "CI-L001-0039",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quel fleuve marque une grande partie de la frontière avec le Liberia ?",
+   "choix": [
+    "Le Cavally",
+    "La Comoé",
+    "Le Bandama",
+    "La Volta noire"
+   ],
+   "bonne": "Le Cavally",
+   "explication": "Le Cavally sépare la Côte d'Ivoire du Liberia sur une grande partie de son cours.",
+   "source": "https://fr.wikipedia.org/wiki/Cavally_(fleuve)"
+  },
+  {
+   "id": "CI-L001-0040",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Le lac de Kossou est un lac de barrage sur quel fleuve ?",
+   "choix": [
+    "Le Bandama",
+    "La Comoé",
+    "Le Sassandra",
+    "Le Cavally"
+   ],
+   "bonne": "Le Bandama",
+   "explication": "Le barrage de Kossou, mis en service en 1972, a créé le plus grand lac du pays.",
+   "source": "https://fr.wikipedia.org/wiki/Lac_de_Kossou"
+  },
+  {
+   "id": "CI-L001-0041",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Sur quel fleuve est construit le barrage hydroélectrique de Soubré ?",
+   "choix": [
+    "Le Sassandra",
+    "Le Bandama",
+    "La Comoé",
+    "Le Cavally"
+   ],
+   "bonne": "Le Sassandra",
+   "explication": "Le barrage de Soubré est mis en service en 2017.",
+   "source": "https://fr.wikipedia.org/wiki/Barrage_de_Soubré"
+  },
+  {
+   "id": "CI-L001-0042",
+   "theme": "geographie",
+   "difficulte": 1,
+   "question": "Sur quelle lagune Abidjan est-elle bâtie ?",
+   "choix": [
+    "La lagune Ébrié",
+    "La lagune Aby",
+    "La lagune Tadio",
+    "La lagune Nokoué"
+   ],
+   "bonne": "La lagune Ébrié",
+   "explication": "La lagune Ébrié s'étend sur environ 130 km le long de la côte.",
+   "source": "https://fr.wikipedia.org/wiki/Lagune_Ébrié"
+  },
+  {
+   "id": "CI-L001-0043",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quel canal, ouvert en 1950, relie la lagune Ébrié à l'océan ?",
+   "choix": [
+    "Le canal de Vridi",
+    "Le canal d'Assinie",
+    "Le canal de Jacqueville",
+    "Le canal de Biétry"
+   ],
+   "bonne": "Le canal de Vridi",
+   "explication": "Son ouverture a permis la création du port d'Abidjan.",
+   "source": "https://fr.wikipedia.org/wiki/Canal_de_Vridi"
+  },
+  {
+   "id": "CI-L001-0044",
+   "theme": "geographie",
+   "difficulte": 3,
+   "question": "Quelle lagune se trouve près de la frontière ghanéenne, vers Adiaké ?",
+   "choix": [
+    "La lagune Aby",
+    "La lagune Ébrié",
+    "La lagune Tadio",
+    "La lagune de Fresco"
+   ],
+   "bonne": "La lagune Aby",
+   "explication": "La lagune Aby borde Adiaké et Assinie, dans le sud-est.",
+   "source": "https://fr.wikipedia.org/wiki/Lagune_Aby"
+  },
+  {
+   "id": "CI-L001-0045",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quelle est la superficie approximative de la Côte d'Ivoire ?",
+   "choix": [
+    "Environ 322 000 km²",
+    "Environ 124 000 km²",
+    "Environ 550 000 km²",
+    "Environ 1 240 000 km²"
+   ],
+   "bonne": "Environ 322 000 km²",
+   "explication": "Le pays couvre 322 463 km².",
+   "source": "https://fr.wikipedia.org/wiki/Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0046",
+   "theme": "geographie",
+   "difficulte": 1,
+   "question": "Quel paysage domine le nord du pays ?",
+   "choix": [
+    "La savane",
+    "La forêt dense humide",
+    "Le désert",
+    "La mangrove"
+   ],
+   "bonne": "La savane",
+   "explication": "La forêt dense couvre le sud ; la savane domine le nord.",
+   "source": "https://fr.wikipedia.org/wiki/Géographie_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0047",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quel est le deuxième port du pays après Abidjan ?",
+   "choix": [
+    "San-Pédro",
+    "Sassandra",
+    "Grand-Bassam",
+    "Tabou"
+   ],
+   "bonne": "San-Pédro",
+   "explication": "Le port de San-Pédro, ouvert en 1971, est un grand port d'exportation du cacao.",
+   "source": "https://fr.wikipedia.org/wiki/Port_de_San-Pédro"
+  },
+  {
+   "id": "CI-L001-0048",
+   "theme": "geographie",
+   "difficulte": 1,
+   "question": "Quelle est la deuxième ville la plus peuplée du pays ?",
+   "choix": [
+    "Bouaké",
+    "Daloa",
+    "Korhogo",
+    "San-Pédro"
+   ],
+   "bonne": "Bouaké",
+   "explication": "Bouaké, au centre, vient après Abidjan.",
+   "source": "https://fr.wikipedia.org/wiki/Bouaké"
+  },
+  {
+   "id": "CI-L001-0049",
+   "theme": "geographie",
+   "difficulte": 3,
+   "question": "Combien de districts autonomes compte le pays ?",
+   "choix": [
+    "2",
+    "3",
+    "5",
+    "14"
+   ],
+   "bonne": "2",
+   "explication": "Abidjan et Yamoussoukro sont les deux districts autonomes.",
+   "source": "https://fr.wikipedia.org/wiki/Districts_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0050",
+   "theme": "geographie",
+   "difficulte": 3,
+   "question": "Combien de régions compte le pays depuis la réorganisation de 2011-2012 ?",
+   "choix": [
+    "31",
+    "14",
+    "19",
+    "26"
+   ],
+   "bonne": "31",
+   "explication": "30 régions créées en 2011, plus le Moronou en 2012.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0051",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Dans quelle partie du pays se trouve le parc national de Taï ?",
+   "choix": [
+    "Le sud-ouest",
+    "Le nord-est",
+    "Le centre",
+    "Le sud-est"
+   ],
+   "bonne": "Le sud-ouest",
+   "explication": "Le parc de Taï s'étend près de la frontière libérienne.",
+   "source": "https://fr.wikipedia.org/wiki/Parc_national_de_Taï"
+  },
+  {
+   "id": "CI-L001-0052",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quel est le plus grand parc national du pays ?",
+   "choix": [
+    "Le parc de la Comoé",
+    "Le parc de Taï",
+    "Le parc de la Marahoué",
+    "Le parc du mont Péko"
+   ],
+   "bonne": "Le parc de la Comoé",
+   "explication": "Dans le nord-est, il couvre plus de 11 000 km².",
+   "source": "https://fr.wikipedia.org/wiki/Parc_national_de_la_Comoé"
+  },
+  {
+   "id": "CI-L001-0053",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quelle ville est surnommée « la ville aux 18 montagnes » ?",
+   "choix": [
+    "Man",
+    "Odienné",
+    "Touba",
+    "Danané"
+   ],
+   "bonne": "Man",
+   "explication": "Man, dans l'ouest, est entourée de reliefs, dont la Dent de Man.",
+   "source": "https://fr.wikipedia.org/wiki/Man_(Côte_d%27Ivoire)"
+  },
+  {
+   "id": "CI-L001-0054",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quel est l'indicatif téléphonique international du pays ?",
+   "choix": [
+    "+225",
+    "+221",
+    "+226",
+    "+233"
+   ],
+   "bonne": "+225",
+   "explication": "+221 Sénégal, +226 Burkina Faso, +233 Ghana.",
+   "source": "https://fr.wikipedia.org/wiki/Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0055",
+   "theme": "geographie",
+   "difficulte": 2,
+   "question": "Quel fuseau horaire la Côte d'Ivoire utilise-t-elle ?",
+   "choix": [
+    "UTC+0",
+    "UTC+1",
+    "UTC−1",
+    "UTC+2"
+   ],
+   "bonne": "UTC+0",
+   "explication": "Le pays vit à l'heure du méridien de Greenwich, sans heure d'été.",
+   "source": "https://fr.wikipedia.org/wiki/Temps_universel"
+  },
+  {
+   "id": "CI-L001-0056",
+   "theme": "villes",
+   "difficulte": 1,
+   "question": "Dans quelle ville se trouve la basilique Notre-Dame-de-la-Paix ?",
+   "choix": [
+    "Yamoussoukro",
+    "Abidjan",
+    "Bouaké",
+    "Grand-Bassam"
+   ],
+   "bonne": "Yamoussoukro",
+   "explication": "Consacrée en 1990, elle est l'une des plus grandes églises du monde.",
+   "source": "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame-de-la-Paix_de_Yamoussoukro"
+  },
+  {
+   "id": "CI-L001-0057",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Quelle ville historique est inscrite à l'UNESCO depuis 2012 ?",
+   "choix": [
+    "Grand-Bassam",
+    "Bingerville",
+    "Assinie",
+    "Sassandra"
+   ],
+   "bonne": "Grand-Bassam",
+   "explication": "Le quartier colonial de Grand-Bassam est classé au patrimoine mondial.",
+   "source": "https://whc.unesco.org/fr/list/1322"
+  },
+  {
+   "id": "CI-L001-0058",
+   "theme": "villes",
+   "difficulte": 1,
+   "question": "Quelle commune d'Abidjan est le quartier des affaires et des tours ?",
+   "choix": [
+    "Le Plateau",
+    "Yopougon",
+    "Abobo",
+    "Koumassi"
+   ],
+   "bonne": "Le Plateau",
+   "explication": "Le Plateau concentre ministères, banques et immeubles de bureaux.",
+   "source": "https://fr.wikipedia.org/wiki/Le_Plateau_(Abidjan)"
+  },
+  {
+   "id": "CI-L001-0059",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Dans quelle commune d'Abidjan se trouve l'université Félix-Houphouët-Boigny ?",
+   "choix": [
+    "Cocody",
+    "Le Plateau",
+    "Adjamé",
+    "Marcory"
+   ],
+   "bonne": "Cocody",
+   "explication": "La principale université publique du pays est à Cocody.",
+   "source": "https://fr.wikipedia.org/wiki/Université_Félix-Houphouët-Boigny"
+  },
+  {
+   "id": "CI-L001-0060",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Le pont Henri-Konan-Bédié relie Cocody à quelle commune ?",
+   "choix": [
+    "Marcory",
+    "Le Plateau",
+    "Treichville",
+    "Yopougon"
+   ],
+   "bonne": "Marcory",
+   "explication": "Ouvert en 2014, il relie la Riviera à Marcory.",
+   "source": "https://fr.wikipedia.org/wiki/Pont_Henri-Konan-Bédié"
+  },
+  {
+   "id": "CI-L001-0061",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quelles communes relie le pont Félix-Houphouët-Boigny ?",
+   "choix": [
+    "Le Plateau et Treichville",
+    "Cocody et Marcory",
+    "Yopougon et Attécoubé",
+    "Adjamé et Abobo"
+   ],
+   "bonne": "Le Plateau et Treichville",
+   "explication": "Ce pont, comme le pont De-Gaulle, franchit la lagune entre Plateau et Treichville.",
+   "source": "https://fr.wikipedia.org/wiki/Pont_Félix-Houphouët-Boigny"
+  },
+  {
+   "id": "CI-L001-0062",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Dans quelle commune se trouve l'aéroport international d'Abidjan ?",
+   "choix": [
+    "Port-Bouët",
+    "Cocody",
+    "Koumassi",
+    "Marcory"
+   ],
+   "bonne": "Port-Bouët",
+   "explication": "L'aéroport Félix-Houphouët-Boigny est à Port-Bouët.",
+   "source": "https://fr.wikipedia.org/wiki/Aéroport_international_Félix-Houphouët-Boigny"
+  },
+  {
+   "id": "CI-L001-0063",
+   "theme": "villes",
+   "difficulte": 1,
+   "question": "Quelle ville est considérée comme la capitale du pays sénoufo ?",
+   "choix": [
+    "Korhogo",
+    "Odienné",
+    "Bondoukou",
+    "Séguéla"
+   ],
+   "bonne": "Korhogo",
+   "explication": "Korhogo est la grande ville du nord et le cœur du pays sénoufo.",
+   "source": "https://fr.wikipedia.org/wiki/Korhogo"
+  },
+  {
+   "id": "CI-L001-0064",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Quelle ville de l'est est surnommée « la ville aux mille mosquées » ?",
+   "choix": [
+    "Bondoukou",
+    "Kong",
+    "Odienné",
+    "Korhogo"
+   ],
+   "bonne": "Bondoukou",
+   "explication": "Bondoukou est un ancien carrefour commercial et religieux.",
+   "source": "https://fr.wikipedia.org/wiki/Bondoukou"
+  },
+  {
+   "id": "CI-L001-0065",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel ensemble ivoirien est inscrit au patrimoine mondial en 2021 ?",
+   "choix": [
+    "Les mosquées de style soudanais du nord",
+    "La basilique de Yamoussoukro",
+    "Le quartier du Plateau",
+    "Les cascades de Man"
+   ],
+   "bonne": "Les mosquées de style soudanais du nord",
+   "explication": "Huit petites mosquées en terre, dont celles de Kong, sont classées en 2021.",
+   "source": "https://whc.unesco.org/fr/list/1648"
+  },
+  {
+   "id": "CI-L001-0066",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Assinie se trouve entre l'océan et quelle lagune ?",
+   "choix": [
+    "La lagune Aby",
+    "La lagune Ébrié",
+    "La lagune Tadio",
+    "La lagune de Fresco"
+   ],
+   "bonne": "La lagune Aby",
+   "explication": "La station balnéaire d'Assinie occupe un cordon entre océan et lagune Aby.",
+   "source": "https://fr.wikipedia.org/wiki/Assinie-Mafia"
+  },
+  {
+   "id": "CI-L001-0067",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Près de Korhogo, quel village est célèbre pour ses tisserands ?",
+   "choix": [
+    "Waraniéné",
+    "Sakassou",
+    "Krindjabo",
+    "Afounkaha"
+   ],
+   "bonne": "Waraniéné",
+   "explication": "Waraniéné réunit des centaines de métiers à tisser traditionnels.",
+   "source": "https://www.cepici.gouv.ci/public/frontend/assets/document/modernisation_du_centre_artisanal_de_waraniene.pdf"
+  },
+  {
+   "id": "CI-L001-0068",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel village est le siège traditionnel du roi des Baoulé ?",
+   "choix": [
+    "Sakassou",
+    "Krindjabo",
+    "Waraniéné",
+    "Kong"
+   ],
+   "bonne": "Sakassou",
+   "explication": "Sakassou, près de Bouaké, est le siège de la royauté baoulé.",
+   "source": "https://fr.wikipedia.org/wiki/Sakassou"
+  },
+  {
+   "id": "CI-L001-0069",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quelle localité est la capitale du royaume agni du Sanwi ?",
+   "choix": [
+    "Krindjabo",
+    "Sakassou",
+    "Bondoukou",
+    "Abengourou"
+   ],
+   "bonne": "Krindjabo",
+   "explication": "Krindjabo, près d'Aboisso, abrite la cour du roi du Sanwi.",
+   "source": "https://fr.wikipedia.org/wiki/Royaume_du_Sanwi"
+  },
+  {
+   "id": "CI-L001-0070",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Quelle ville abrite un jardin botanique créé à l'époque coloniale ?",
+   "choix": [
+    "Bingerville",
+    "Korhogo",
+    "Daloa",
+    "San-Pédro"
+   ],
+   "bonne": "Bingerville",
+   "explication": "Le jardin botanique de Bingerville date du début du XXe siècle.",
+   "source": "https://fr.wikipedia.org/wiki/Bingerville"
+  },
+  {
+   "id": "CI-L001-0071",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Dans quelle commune d'Abidjan se trouve le Musée des civilisations ?",
+   "choix": [
+    "Le Plateau",
+    "Cocody",
+    "Treichville",
+    "Yopougon"
+   ],
+   "bonne": "Le Plateau",
+   "explication": "Le Musée des civilisations de Côte d'Ivoire est situé au Plateau.",
+   "source": "https://fr.wikipedia.org/wiki/Musée_des_civilisations_de_Côte_d%27Ivoire"
+  },
+  {
+   "id": "CI-L001-0072",
+   "theme": "villes",
+   "difficulte": 1,
+   "question": "Quels animaux vivent dans le lac du palais présidentiel de Yamoussoukro ?",
+   "choix": [
+    "Des crocodiles",
+    "Des hippopotames",
+    "Des lamantins",
+    "Des tortues géantes"
+   ],
+   "bonne": "Des crocodiles",
+   "explication": "Les crocodiles sacrés de Yamoussoukro sont une attraction célèbre.",
+   "source": "https://fr.wikipedia.org/wiki/Yamoussoukro"
+  },
+  {
+   "id": "CI-L001-0073",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Dans quelle commune d'Abidjan se trouvait la célèbre « Rue Princesse » ?",
+   "choix": [
+    "Yopougon",
+    "Cocody",
+    "Marcory",
+    "Treichville"
+   ],
+   "bonne": "Yopougon",
+   "explication": "Haut lieu de la nuit abidjanaise, elle a été démolie en 2011.",
+   "source": "https://fr.wikipedia.org/wiki/Rue_Princesse"
+  },
+  {
+   "id": "CI-L001-0074",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Quel est le chef-lieu de la région du Poro ?",
+   "choix": [
+    "Korhogo",
+    "Ferkessédougou",
+    "Boundiali",
+    "Odienné"
+   ],
+   "bonne": "Korhogo",
+   "explication": "La région du Poro fait partie du district des Savanes.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0075",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Quel est le chef-lieu de la région du Gbêkê ?",
+   "choix": [
+    "Bouaké",
+    "Katiola",
+    "Dimbokro",
+    "Daoukro"
+   ],
+   "bonne": "Bouaké",
+   "explication": "Le Gbêkê est la région de Bouaké, au centre du pays.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0076",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Quel est le chef-lieu de la région du Tonkpi ?",
+   "choix": [
+    "Man",
+    "Danané",
+    "Duékoué",
+    "Touba"
+   ],
+   "bonne": "Man",
+   "explication": "Le Tonkpi est la région montagneuse de Man.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0077",
+   "theme": "villes",
+   "difficulte": 2,
+   "question": "Quel est le chef-lieu de la région du Haut-Sassandra ?",
+   "choix": [
+    "Daloa",
+    "Soubré",
+    "Issia",
+    "Gagnoa"
+   ],
+   "bonne": "Daloa",
+   "explication": "Daloa est la grande ville du centre-ouest.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0078",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Gontougo ?",
+   "choix": [
+    "Bondoukou",
+    "Bouna",
+    "Abengourou",
+    "Daoukro"
+   ],
+   "bonne": "Bondoukou",
+   "explication": "Le Gontougo est dans le district du Zanzan.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0079",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région de l'Indénié-Djuablin ?",
+   "choix": [
+    "Abengourou",
+    "Aboisso",
+    "Adzopé",
+    "Bongouanou"
+   ],
+   "bonne": "Abengourou",
+   "explication": "Abengourou est aussi le siège du royaume agni de l'Indénié.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0080",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Kabadougou ?",
+   "choix": [
+    "Odienné",
+    "Touba",
+    "Minignan",
+    "Séguéla"
+   ],
+   "bonne": "Odienné",
+   "explication": "Le Kabadougou est dans le district du Denguélé, au nord-ouest.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0081",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région de la Nawa ?",
+   "choix": [
+    "Soubré",
+    "Daloa",
+    "Sassandra",
+    "Guiglo"
+   ],
+   "bonne": "Soubré",
+   "explication": "La Nawa est une grande zone de production de cacao.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0082",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Gôh ?",
+   "choix": [
+    "Gagnoa",
+    "Divo",
+    "Daloa",
+    "Soubré"
+   ],
+   "bonne": "Gagnoa",
+   "explication": "Le Gôh fait partie du district du Gôh-Djiboua.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0083",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région de la Marahoué ?",
+   "choix": [
+    "Bouaflé",
+    "Zuénoula",
+    "Sinfra",
+    "Daloa"
+   ],
+   "bonne": "Bouaflé",
+   "explication": "La Marahoué tire son nom d'un affluent du Bandama.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0084",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Worodougou ?",
+   "choix": [
+    "Séguéla",
+    "Mankono",
+    "Touba",
+    "Odienné"
+   ],
+   "bonne": "Séguéla",
+   "explication": "Séguéla est connue pour ses gisements de diamants.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0085",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Sud-Comoé ?",
+   "choix": [
+    "Aboisso",
+    "Adiaké",
+    "Grand-Bassam",
+    "Abengourou"
+   ],
+   "bonne": "Aboisso",
+   "explication": "Le Sud-Comoé est la région frontalière du sud-est.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0086",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région de l'Agnéby-Tiassa ?",
+   "choix": [
+    "Agboville",
+    "Adzopé",
+    "Dabou",
+    "Tiassalé"
+   ],
+   "bonne": "Agboville",
+   "explication": "Agboville est au nord d'Abidjan, dans le district des Lagunes.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0087",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Hambol ?",
+   "choix": [
+    "Katiola",
+    "Dabakala",
+    "Bouaké",
+    "Niakaramandougou"
+   ],
+   "bonne": "Katiola",
+   "explication": "Katiola est réputée pour sa poterie.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0088",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région de la Bagoué ?",
+   "choix": [
+    "Boundiali",
+    "Tengréla",
+    "Korhogo",
+    "Odienné"
+   ],
+   "bonne": "Boundiali",
+   "explication": "La Bagoué est dans le district des Savanes.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0089",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Tchologo ?",
+   "choix": [
+    "Ferkessédougou",
+    "Kong",
+    "Korhogo",
+    "Ouangolodougou"
+   ],
+   "bonne": "Ferkessédougou",
+   "explication": "Ferkessédougou est un carrefour ferroviaire et sucrier du nord.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0090",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Bounkani ?",
+   "choix": [
+    "Bouna",
+    "Bondoukou",
+    "Doropo",
+    "Téhini"
+   ],
+   "bonne": "Bouna",
+   "explication": "Le Bounkani, au nord-est, abrite une grande partie du parc de la Comoé.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0091",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Cavally ?",
+   "choix": [
+    "Guiglo",
+    "Duékoué",
+    "Man",
+    "Toulépleu"
+   ],
+   "bonne": "Guiglo",
+   "explication": "La région tire son nom du fleuve Cavally.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0092",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Guémon ?",
+   "choix": [
+    "Duékoué",
+    "Guiglo",
+    "Bangolo",
+    "Man"
+   ],
+   "bonne": "Duékoué",
+   "explication": "Le Guémon est dans le district des Montagnes.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0093",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Lôh-Djiboua ?",
+   "choix": [
+    "Divo",
+    "Lakota",
+    "Gagnoa",
+    "Grand-Lahou"
+   ],
+   "bonne": "Divo",
+   "explication": "Divo est une ville du centre-sud, dans le district du Gôh-Djiboua.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0094",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région de la Mé ?",
+   "choix": [
+    "Adzopé",
+    "Agboville",
+    "Alépé",
+    "Akoupé"
+   ],
+   "bonne": "Adzopé",
+   "explication": "La Mé est dans le district des Lagunes.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0095",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Moronou ?",
+   "choix": [
+    "Bongouanou",
+    "Daoukro",
+    "Dimbokro",
+    "Arrah"
+   ],
+   "bonne": "Bongouanou",
+   "explication": "Le Moronou est créé en 2012, devenant la 31e région.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0096",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région de l'Iffou ?",
+   "choix": [
+    "Daoukro",
+    "Bongouanou",
+    "Dimbokro",
+    "M'Bahiakro"
+   ],
+   "bonne": "Daoukro",
+   "explication": "L'Iffou est dans le district des Lacs.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0097",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du N'Zi ?",
+   "choix": [
+    "Dimbokro",
+    "Bocanda",
+    "Daoukro",
+    "Toumodi"
+   ],
+   "bonne": "Dimbokro",
+   "explication": "La région tire son nom de la rivière N'Zi.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0098",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Bafing ?",
+   "choix": [
+    "Touba",
+    "Séguéla",
+    "Odienné",
+    "Biankouma"
+   ],
+   "bonne": "Touba",
+   "explication": "Le Bafing est dans le district du Woroba, au nord-ouest.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0099",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Béré ?",
+   "choix": [
+    "Mankono",
+    "Séguéla",
+    "Katiola",
+    "Touba"
+   ],
+   "bonne": "Mankono",
+   "explication": "Le Béré est dans le district du Woroba.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0100",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Folon ?",
+   "choix": [
+    "Minignan",
+    "Odienné",
+    "Kaniasso",
+    "Boundiali"
+   ],
+   "bonne": "Minignan",
+   "explication": "Le Folon, à la frontière malienne et guinéenne, est dans le district du Denguélé.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0101",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région des Grands-Ponts ?",
+   "choix": [
+    "Dabou",
+    "Jacqueville",
+    "Grand-Lahou",
+    "Agboville"
+   ],
+   "bonne": "Dabou",
+   "explication": "Les Grands-Ponts sont à l'ouest d'Abidjan, le long de la lagune Ébrié.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0102",
+   "theme": "villes",
+   "difficulte": 3,
+   "question": "Quel est le chef-lieu de la région du Gbôklé ?",
+   "choix": [
+    "Sassandra",
+    "San-Pédro",
+    "Fresco",
+    "Soubré"
+   ],
+   "bonne": "Sassandra",
+   "explication": "Le Gbôklé est dans le district du Bas-Sassandra.",
+   "source": "https://fr.wikipedia.org/wiki/Régions_de_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0103",
+   "theme": "langues",
+   "difficulte": 1,
+   "question": "Quelle est la langue officielle de la Côte d'Ivoire ?",
+   "choix": [
+    "Le français",
+    "Le dioula",
+    "Le baoulé",
+    "L'anglais"
+   ],
+   "bonne": "Le français",
+   "explication": "Le français est la langue officielle ; une soixantaine de langues sont parlées.",
+   "source": "https://fr.wikipedia.org/wiki/Langues_en_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0104",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "Environ combien de langues sont parlées en Côte d'Ivoire ?",
+   "choix": [
+    "Une soixantaine",
+    "Une dizaine",
+    "Environ 200",
+    "Trois"
+   ],
+   "bonne": "Une soixantaine",
+   "explication": "On compte une soixantaine de langues réparties en quatre grands groupes.",
+   "source": "https://fr.wikipedia.org/wiki/Langues_en_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0105",
+   "theme": "langues",
+   "difficulte": 1,
+   "question": "Quelle langue mandingue sert surtout de langue du commerce ?",
+   "choix": [
+    "Le dioula",
+    "Le baoulé",
+    "Le bété",
+    "L'attié"
+   ],
+   "bonne": "Le dioula",
+   "explication": "Le dioula est une langue véhiculaire très répandue, surtout dans le nord et sur les marchés.",
+   "source": "https://fr.wikipedia.org/wiki/Dioula_(langue)"
+  },
+  {
+   "id": "CI-L001-0106",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "À quel groupe linguistique appartient le baoulé ?",
+   "choix": [
+    "Akan",
+    "Mandé",
+    "Gur",
+    "Krou"
+   ],
+   "bonne": "Akan",
+   "explication": "Le baoulé est une langue akan, proche de l'agni.",
+   "source": "https://fr.wikipedia.org/wiki/Langues_en_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0107",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "À quel groupe linguistique appartient le bété ?",
+   "choix": [
+    "Krou",
+    "Akan",
+    "Mandé",
+    "Gur"
+   ],
+   "bonne": "Krou",
+   "explication": "Le bété fait partie des langues krou de l'ouest.",
+   "source": "https://fr.wikipedia.org/wiki/Langues_en_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0108",
+   "theme": "langues",
+   "difficulte": 3,
+   "question": "À quel groupe linguistique appartient le sénoufo ?",
+   "choix": [
+    "Gur",
+    "Akan",
+    "Krou",
+    "Mandé"
+   ],
+   "bonne": "Gur",
+   "explication": "Les langues sénoufo appartiennent au groupe gur (voltaïque).",
+   "source": "https://fr.wikipedia.org/wiki/Langues_en_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0109",
+   "theme": "langues",
+   "difficulte": 3,
+   "question": "L'ébrié, l'attié et l'adioukrou sont des langues…",
+   "choix": [
+    "Lagunaires",
+    "Mandé",
+    "Gur",
+    "Krou"
+   ],
+   "bonne": "Lagunaires",
+   "explication": "Ces langues kwa sont parlées autour des lagunes du sud.",
+   "source": "https://fr.wikipedia.org/wiki/Langues_en_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0110",
+   "theme": "langues",
+   "difficulte": 1,
+   "question": "Dans quelle ville le nouchi est-il né ?",
+   "choix": [
+    "Abidjan",
+    "Bouaké",
+    "Korhogo",
+    "Daloa"
+   ],
+   "bonne": "Abidjan",
+   "explication": "Le nouchi naît dans la jeunesse abidjanaise vers la fin des années 1970.",
+   "source": "https://fr.wikipedia.org/wiki/Nouchi"
+  },
+  {
+   "id": "CI-L001-0111",
+   "theme": "langues",
+   "difficulte": 1,
+   "question": "En nouchi, que désigne « une go » ?",
+   "choix": [
+    "Une fille",
+    "Un garçon",
+    "Une voiture",
+    "Un repas"
+   ],
+   "bonne": "Une fille",
+   "explication": "« Go » désigne une fille ou une petite amie.",
+   "source": "https://fr.wikipedia.org/wiki/Nouchi"
+  },
+  {
+   "id": "CI-L001-0112",
+   "theme": "langues",
+   "difficulte": 1,
+   "question": "En français ivoirien, que veut dire « s'enjailler » ?",
+   "choix": [
+    "S'amuser",
+    "Travailler",
+    "Se fâcher",
+    "Dormir"
+   ],
+   "bonne": "S'amuser",
+   "explication": "« S'enjailler », c'est faire la fête, prendre du plaisir.",
+   "source": "https://fr.wikipedia.org/wiki/Nouchi"
+  },
+  {
+   "id": "CI-L001-0113",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "En nouchi, que fait celui qui « farote » ?",
+   "choix": [
+    "Il frime en dépensant",
+    "Il se cache",
+    "Il étudie",
+    "Il cuisine"
+   ],
+   "bonne": "Il frime en dépensant",
+   "explication": "« Faroter », c'est étaler sa richesse ; un phénomène associé au coupé-décalé.",
+   "source": "https://fr.wikipedia.org/wiki/Coupé-décalé"
+  },
+  {
+   "id": "CI-L001-0114",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "À Abidjan, qui appelle-t-on un « brouteur » ?",
+   "choix": [
+    "Un arnaqueur sur Internet",
+    "Un éleveur",
+    "Un vendeur de garba",
+    "Un chauffeur de gbaka"
+   ],
+   "bonne": "Un arnaqueur sur Internet",
+   "explication": "Le mot désigne les auteurs d'escroqueries en ligne.",
+   "source": "https://fr.wikipedia.org/wiki/Nouchi"
+  },
+  {
+   "id": "CI-L001-0115",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "En français ivoirien, que signifie « Yako ! » ?",
+   "choix": [
+    "Courage, désolé",
+    "Bonjour",
+    "Bravo",
+    "Allons-y"
+   ],
+   "bonne": "Courage, désolé",
+   "explication": "« Yako » s'emploie pour consoler ou compatir.",
+   "source": "https://fr.wikipedia.org/wiki/Nouchi"
+  },
+  {
+   "id": "CI-L001-0116",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "En nouchi, que désigne « un môgô » ?",
+   "choix": [
+    "Une personne",
+    "Un taxi",
+    "Un plat",
+    "Un billet"
+   ],
+   "bonne": "Une personne",
+   "explication": "Venu du dioula, « môgô » signifie une personne, un gars.",
+   "source": "https://fr.wikipedia.org/wiki/Nouchi"
+  },
+  {
+   "id": "CI-L001-0117",
+   "theme": "langues",
+   "difficulte": 1,
+   "question": "Que signifie « Akwaba », mot venu des langues akan ?",
+   "choix": [
+    "Bienvenue",
+    "Au revoir",
+    "Merci",
+    "Bonne nuit"
+   ],
+   "bonne": "Bienvenue",
+   "explication": "« Akwaba » accueille les visiteurs, jusque sur les panneaux d'entrée des villes.",
+   "source": "https://fr.wikipedia.org/wiki/Baoulés"
+  },
+  {
+   "id": "CI-L001-0118",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "Chez les Baoulé, un garçon né un dimanche s'appelle souvent :",
+   "choix": [
+    "Kouassi",
+    "Kouamé",
+    "Koffi",
+    "Yao"
+   ],
+   "bonne": "Kouassi",
+   "explication": "Les prénoms akan indiquent le jour de naissance ; dimanche donne Kouassi.",
+   "source": "https://en.wikipedia.org/wiki/Akan_names"
+  },
+  {
+   "id": "CI-L001-0119",
+   "theme": "langues",
+   "difficulte": 2,
+   "question": "Chez les Baoulé, un garçon né un vendredi s'appelle souvent :",
+   "choix": [
+    "Koffi",
+    "Kouadio",
+    "Konan",
+    "Kouakou"
+   ],
+   "bonne": "Koffi",
+   "explication": "Vendredi donne Koffi.",
+   "source": "https://en.wikipedia.org/wiki/Akan_names"
+  },
+  {
+   "id": "CI-L001-0120",
+   "theme": "langues",
+   "difficulte": 3,
+   "question": "Chez les Baoulé, un garçon né un samedi s'appelle souvent :",
+   "choix": [
+    "Kouamé",
+    "Yao",
+    "Kouassi",
+    "Kouadio"
+   ],
+   "bonne": "Kouamé",
+   "explication": "Samedi donne Kouamé.",
+   "source": "https://en.wikipedia.org/wiki/Akan_names"
+  },
+  {
+   "id": "CI-L001-0121",
+   "theme": "langues",
+   "difficulte": 3,
+   "question": "Chez les Baoulé, un garçon né un jeudi s'appelle souvent :",
+   "choix": [
+    "Yao",
+    "Konan",
+    "Koffi",
+    "Kouakou"
+   ],
+   "bonne": "Yao",
+   "explication": "Jeudi donne Yao.",
+   "source": "https://en.wikipedia.org/wiki/Akan_names"
+  },
+  {
+   "id": "CI-L001-0122",
+   "theme": "langues",
+   "difficulte": 3,
+   "question": "Chez les Baoulé, un garçon né un lundi s'appelle souvent :",
+   "choix": [
+    "Kouadio",
+    "Kouamé",
+    "Kouassi",
+    "Yao"
+   ],
+   "bonne": "Kouadio",
+   "explication": "Lundi donne Kouadio.",
+   "source": "https://en.wikipedia.org/wiki/Akan_names"
+  },
+  {
+   "id": "CI-L001-0123",
+   "theme": "langues",
+   "difficulte": 3,
+   "question": "Chez les Baoulé, un garçon né un mardi s'appelle souvent :",
+   "choix": [
+    "Konan",
+    "Koffi",
+    "Kouakou",
+    "Kouamé"
+   ],
+   "bonne": "Konan",
+   "explication": "Mardi donne Konan.",
+   "source": "https://en.wikipedia.org/wiki/Akan_names"
+  },
+  {
+   "id": "CI-L001-0124",
+   "theme": "langues",
+   "difficulte": 3,
+   "question": "Chez les Baoulé, une fille née un dimanche s'appelle souvent :",
+   "choix": [
+    "Akissi",
+    "Adjoua",
+    "Amenan",
+    "Affoué"
+   ],
+   "bonne": "Akissi",
+   "explication": "Dimanche donne Akissi pour une fille.",
+   "source": "https://en.wikipedia.org/wiki/Akan_names"
+  },
+  {
+   "id": "CI-L001-0125",
+   "theme": "langues",
+   "difficulte": 3,
+   "question": "Le lobi est surtout parlé autour de quelle ville ?",
+   "choix": [
+    "Bouna",
+    "Man",
+    "Daloa",
+    "Divo"
+   ],
+   "bonne": "Bouna",
+   "explication": "Les Lobi vivent dans le nord-est, autour de Bouna.",
+   "source": "https://fr.wikipedia.org/wiki/Lobi_(peuple)"
+  },
+  {
+   "id": "CI-L001-0126",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Quelle fête des N'zima se déroule chaque année à Grand-Bassam ?",
+   "choix": [
+    "L'Abissa",
+    "Le Paquinou",
+    "La fête des ignames",
+    "Le Dipri"
+   ],
+   "bonne": "L'Abissa",
+   "explication": "L'Abissa, fin octobre-novembre, est un temps de réjouissance et de critique sociale.",
+   "source": "https://fr.wikipedia.org/wiki/Abissa"
+  },
+  {
+   "id": "CI-L001-0127",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Chez les Baoulé, quel nom porte la fête de Pâques au village ?",
+   "choix": [
+    "Le Paquinou",
+    "L'Abissa",
+    "Le Dipri",
+    "Le Poro"
+   ],
+   "bonne": "Le Paquinou",
+   "explication": "À Pâques, les Baoulé rentrent au village pour le Paquinou.",
+   "source": "https://fr.wikipedia.org/wiki/Paquinou"
+  },
+  {
+   "id": "CI-L001-0128",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Quelle fête akan célèbre la nouvelle récolte de l'igname ?",
+   "choix": [
+    "La fête des ignames",
+    "L'Abissa",
+    "Le Paquinou",
+    "Le Poro"
+   ],
+   "bonne": "La fête des ignames",
+   "explication": "Agni, Abron et Baoulé fêtent l'arrivée de la nouvelle igname.",
+   "source": "https://fr.wikipedia.org/wiki/Cuisine_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0129",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Comment s'appelle la société d'initiation des Sénoufo ?",
+   "choix": [
+    "Le Poro",
+    "Le Dipri",
+    "L'Abissa",
+    "Le Zaouli"
+   ],
+   "bonne": "Le Poro",
+   "explication": "Le Poro structure l'éducation et la vie sociale en pays sénoufo.",
+   "source": "https://fr.wikipedia.org/wiki/Poro_(société_initiatique)"
+  },
+  {
+   "id": "CI-L001-0130",
+   "theme": "traditions",
+   "difficulte": 3,
+   "question": "Le Dipri est une fête des Abidji célébrée surtout dans quelle localité ?",
+   "choix": [
+    "Gomon",
+    "Sakassou",
+    "Krindjabo",
+    "Afounkaha"
+   ],
+   "bonne": "Gomon",
+   "explication": "Le Dipri de Gomon, près de Sikensi, est une fête de purification.",
+   "source": "https://fr.wikipedia.org/wiki/Dipri"
+  },
+  {
+   "id": "CI-L001-0131",
+   "theme": "traditions",
+   "difficulte": 3,
+   "question": "Chez les Ébrié et les Adioukrou, la société s'organise en…",
+   "choix": [
+    "Classes d'âge",
+    "Castes",
+    "Clans royaux",
+    "Confréries de chasseurs"
+   ],
+   "bonne": "Classes d'âge",
+   "explication": "Les peuples lagunaires sont organisés en générations ou classes d'âge.",
+   "source": "https://fr.wikipedia.org/wiki/Lagune_Ébrié"
+  },
+  {
+   "id": "CI-L001-0132",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Dans la région de Man, quels danseurs masqués impressionnent par leur hauteur ?",
+   "choix": [
+    "Les échassiers",
+    "Les acrobates zaouli",
+    "Les danseurs goli",
+    "Les jongleurs abissa"
+   ],
+   "bonne": "Les échassiers",
+   "explication": "Les masques dan dansent juchés sur de hautes échasses.",
+   "source": "https://fr.wikipedia.org/wiki/Dan_(peuple)"
+  },
+  {
+   "id": "CI-L001-0133",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Le Zaouli est une danse masquée de quel peuple ?",
+   "choix": [
+    "Les Gouro",
+    "Les Baoulé",
+    "Les Sénoufo",
+    "Les Dan"
+   ],
+   "bonne": "Les Gouro",
+   "explication": "Le Zaouli des Gouro est inscrit au patrimoine immatériel de l'UNESCO en 2017.",
+   "source": "https://ich.unesco.org/fr/RL/zaouli-musique-et-danse-populaires-des-communautes-gouro-de-cote-d-ivoire-01255"
+  },
+  {
+   "id": "CI-L001-0134",
+   "theme": "traditions",
+   "difficulte": 3,
+   "question": "En quelle année le Zaouli est-il inscrit au patrimoine immatériel de l'UNESCO ?",
+   "choix": [
+    "2017",
+    "2008",
+    "2012",
+    "2023"
+   ],
+   "bonne": "2017",
+   "explication": "Il suit le Gbofé (2008) et le balafon sénoufo (2012).",
+   "source": "https://ich.unesco.org/fr/RL/zaouli-musique-et-danse-populaires-des-communautes-gouro-de-cote-d-ivoire-01255"
+  },
+  {
+   "id": "CI-L001-0135",
+   "theme": "traditions",
+   "difficulte": 3,
+   "question": "En 2023, quel savoir-faire ivoirien est inscrit à l'UNESCO ?",
+   "choix": [
+    "Le tissage du pagne",
+    "La sculpture des masques",
+    "La pêche lagunaire",
+    "La poterie de Katiola"
+   ],
+   "bonne": "Le tissage du pagne",
+   "explication": "Le savoir-faire traditionnel du tissage du pagne entre au patrimoine immatériel en 2023.",
+   "source": "https://www.aip.ci/?p=15817"
+  },
+  {
+   "id": "CI-L001-0136",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Le « kita » est un pagne…",
+   "choix": [
+    "Tissé en bandes",
+    "Imprimé industriellement",
+    "Peint à la main",
+    "Teint à l'indigo"
+   ],
+   "bonne": "Tissé en bandes",
+   "explication": "Le kita akan assemble des bandes tissées aux motifs géométriques.",
+   "source": "https://www.aip.ci/?p=15817"
+  },
+  {
+   "id": "CI-L001-0137",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Les « toiles de Korhogo » sont des tissus…",
+   "choix": [
+    "Peints à la main",
+    "Brodés de perles",
+    "Imprimés en usine",
+    "Tissés en soie"
+   ],
+   "bonne": "Peints à la main",
+   "explication": "Ces toiles de coton sont peintes de motifs inspirés de la culture sénoufo.",
+   "source": "https://fr.wikipedia.org/wiki/Korhogo"
+  },
+  {
+   "id": "CI-L001-0138",
+   "theme": "traditions",
+   "difficulte": 2,
+   "question": "Les poids akan en laiton servaient à peser…",
+   "choix": [
+    "La poudre d'or",
+    "Le sel",
+    "Le cacao",
+    "Le riz"
+   ],
+   "bonne": "La poudre d'or",
+   "explication": "Ces petits poids figuratifs servaient au commerce de l'or.",
+   "source": "https://fr.wikipedia.org/wiki/Akans"
+  },
+  {
+   "id": "CI-L001-0139",
+   "theme": "traditions",
+   "difficulte": 3,
+   "question": "Le mapouka est une danse originaire de quelle zone ?",
+   "choix": [
+    "Le littoral du sud",
+    "Le pays sénoufo",
+    "Les montagnes de l'ouest",
+    "Le pays abron"
+   ],
+   "bonne": "Le littoral du sud",
+   "explication": "Le mapouka vient des peuples du littoral, autour de Dabou et Jacqueville.",
+   "source": "https://fr.wikipedia.org/wiki/Musique_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0140",
+   "theme": "cuisine",
+   "difficulte": 1,
+   "question": "À partir de quoi prépare-t-on l'attiéké ?",
+   "choix": [
+    "Le manioc",
+    "L'igname",
+    "Le riz",
+    "Le maïs"
+   ],
+   "bonne": "Le manioc",
+   "explication": "L'attiéké est une semoule de manioc fermenté et cuit à la vapeur.",
+   "source": "https://fr.wikipedia.org/wiki/Attiéké"
+  },
+  {
+   "id": "CI-L001-0141",
+   "theme": "cuisine",
+   "difficulte": 1,
+   "question": "Qu'est-ce que l'alloco ?",
+   "choix": [
+    "De la banane plantain frite",
+    "Du manioc bouilli",
+    "Des beignets de maïs",
+    "Du riz au gras"
+   ],
+   "bonne": "De la banane plantain frite",
+   "explication": "L'alloco se mange souvent avec du piment et du poisson.",
+   "source": "https://fr.wikipedia.org/wiki/Alloco"
+  },
+  {
+   "id": "CI-L001-0142",
+   "theme": "cuisine",
+   "difficulte": 1,
+   "question": "Le garba associe l'attiéké à quel aliment ?",
+   "choix": [
+    "Du thon frit",
+    "Du poulet braisé",
+    "Des escargots",
+    "Des crevettes"
+   ],
+   "bonne": "Du thon frit",
+   "explication": "Le garba, plat populaire, est servi avec piment et oignons.",
+   "source": "https://fr.wikipedia.org/wiki/Garba_(plat)"
+  },
+  {
+   "id": "CI-L001-0143",
+   "theme": "cuisine",
+   "difficulte": 1,
+   "question": "Le foutou est le plus souvent une pâte de…",
+   "choix": [
+    "Igname ou banane pilée",
+    "Riz écrasé",
+    "Mil fermenté",
+    "Maïs grillé"
+   ],
+   "bonne": "Igname ou banane pilée",
+   "explication": "On pile l'igname ou la banane plantain cuite jusqu'à obtenir une pâte.",
+   "source": "https://fr.wikipedia.org/wiki/Foutou"
+  },
+  {
+   "id": "CI-L001-0144",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Quel plat mijote à l'étouffée dans un canari en terre ?",
+   "choix": [
+    "Le kédjénou",
+    "Le garba",
+    "L'alloco",
+    "Le placali"
+   ],
+   "bonne": "Le kédjénou",
+   "explication": "Le kédjénou de poulet cuit dans son jus, sans ajout d'eau.",
+   "source": "https://fr.wikipedia.org/wiki/Kedjenou"
+  },
+  {
+   "id": "CI-L001-0145",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Le placali est une pâte à base de…",
+   "choix": [
+    "Manioc fermenté",
+    "Igname",
+    "Riz",
+    "Banane plantain"
+   ],
+   "bonne": "Manioc fermenté",
+   "explication": "Le placali accompagne souvent la sauce kopè ou la sauce gombo.",
+   "source": "https://fr.wikipedia.org/wiki/Placali"
+  },
+  {
+   "id": "CI-L001-0146",
+   "theme": "cuisine",
+   "difficulte": 1,
+   "question": "La sauce graine est préparée à partir de…",
+   "choix": [
+    "Noix de palme",
+    "Arachide",
+    "Gombo",
+    "Feuilles de manioc"
+   ],
+   "bonne": "Noix de palme",
+   "explication": "La sauce graine utilise la pulpe des graines de palme.",
+   "source": "https://fr.wikipedia.org/wiki/Cuisine_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0147",
+   "theme": "cuisine",
+   "difficulte": 1,
+   "question": "De quelle fleur tire-t-on le bissap ?",
+   "choix": [
+    "L'hibiscus",
+    "Le bougainvillier",
+    "Le frangipanier",
+    "Le jasmin"
+   ],
+   "bonne": "L'hibiscus",
+   "explication": "Le bissap est une boisson de fleurs d'hibiscus séchées.",
+   "source": "https://fr.wikipedia.org/wiki/Bissap"
+  },
+  {
+   "id": "CI-L001-0148",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Quel est l'ingrédient principal du gnamakoudji ?",
+   "choix": [
+    "Le gingembre",
+    "Le citron",
+    "Le bissap",
+    "La menthe"
+   ],
+   "bonne": "Le gingembre",
+   "explication": "Le gnamakoudji est un jus de gingembre très apprécié.",
+   "source": "https://fr.wikipedia.org/wiki/Cuisine_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0149",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Qu'est-ce que le bangui ?",
+   "choix": [
+    "Du vin de palme",
+    "Du jus de gingembre",
+    "De la bière de mil",
+    "Du lait caillé"
+   ],
+   "bonne": "Du vin de palme",
+   "explication": "Le bangui est la sève fermentée du palmier.",
+   "source": "https://fr.wikipedia.org/wiki/Vin_de_palme"
+  },
+  {
+   "id": "CI-L001-0150",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Le tchapalo est une bière traditionnelle à base de…",
+   "choix": [
+    "Mil ou sorgho",
+    "Manioc",
+    "Banane",
+    "Riz"
+   ],
+   "bonne": "Mil ou sorgho",
+   "explication": "Le tchapalo est surtout brassé dans le nord.",
+   "source": "https://fr.wikipedia.org/wiki/Tchapalo"
+  },
+  {
+   "id": "CI-L001-0151",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Le koutoukou est une eau-de-vie obtenue en distillant…",
+   "choix": [
+    "Le vin de palme",
+    "Le jus de canne",
+    "Le lait",
+    "Le jus d'ananas"
+   ],
+   "bonne": "Le vin de palme",
+   "explication": "Le koutoukou est un alcool artisanal très fort.",
+   "source": "https://fr.wikipedia.org/wiki/Koutoukou"
+  },
+  {
+   "id": "CI-L001-0152",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Le claclo est un beignet de…",
+   "choix": [
+    "Banane plantain mûre",
+    "Maïs",
+    "Haricot",
+    "Manioc"
+   ],
+   "bonne": "Banane plantain mûre",
+   "explication": "On écrase la banane très mûre avant de la frire en boulettes.",
+   "source": "https://fr.wikipedia.org/wiki/Cuisine_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0153",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Qu'est-ce que le choukouya ?",
+   "choix": [
+    "De la viande grillée",
+    "Une soupe de poisson",
+    "Un dessert lacté",
+    "Une galette de manioc"
+   ],
+   "bonne": "De la viande grillée",
+   "explication": "Le choukouya est une viande, souvent de mouton, grillée et épicée.",
+   "source": "https://fr.wikipedia.org/wiki/Cuisine_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0154",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Le dèguè est un dessert à base de lait caillé et de…",
+   "choix": [
+    "Mil",
+    "Riz",
+    "Banane",
+    "Manioc"
+   ],
+   "bonne": "Mil",
+   "explication": "Le dèguè mélange petites boulettes de mil et lait caillé sucré.",
+   "source": "https://fr.wikipedia.org/wiki/Cuisine_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0155",
+   "theme": "cuisine",
+   "difficulte": 1,
+   "question": "Comment appelle-t-on un restaurant populaire en plein air ?",
+   "choix": [
+    "Un maquis",
+    "Un garbadrome",
+    "Un kiosque",
+    "Une buvette royale"
+   ],
+   "bonne": "Un maquis",
+   "explication": "Le maquis sert poisson braisé, attiéké et alloco.",
+   "source": "https://fr.wikipedia.org/wiki/Maquis_(restaurant)"
+  },
+  {
+   "id": "CI-L001-0156",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "Comment appelle-t-on un lieu où l'on vend surtout de l'alloco ?",
+   "choix": [
+    "Un allocodrome",
+    "Un maquis",
+    "Un garbadrome",
+    "Un tchapalodrome"
+   ],
+   "bonne": "Un allocodrome",
+   "explication": "L'allocodrome de Cocody est l'un des plus connus.",
+   "source": "https://fr.wikipedia.org/wiki/Alloco"
+  },
+  {
+   "id": "CI-L001-0157",
+   "theme": "cuisine",
+   "difficulte": 2,
+   "question": "L'attiéké est traditionnellement associé à quels peuples ?",
+   "choix": [
+    "Les peuples lagunaires",
+    "Les Sénoufo",
+    "Les Dan",
+    "Les Lobi"
+   ],
+   "bonne": "Les peuples lagunaires",
+   "explication": "Adioukrou, Ébrié et Alladian ont développé sa préparation.",
+   "source": "https://fr.wikipedia.org/wiki/Attiéké"
+  },
+  {
+   "id": "CI-L001-0158",
+   "theme": "musique",
+   "difficulte": 1,
+   "question": "Quel artiste a lancé le coupé-décalé au début des années 2000 ?",
+   "choix": [
+    "Douk Saga",
+    "Alpha Blondy",
+    "Meiway",
+    "Tiken Jah Fakoly"
+   ],
+   "bonne": "Douk Saga",
+   "explication": "Douk Saga et la Jet Set popularisent le coupé-décalé vers 2002-2003.",
+   "source": "https://fr.wikipedia.org/wiki/Douk_Saga"
+  },
+  {
+   "id": "CI-L001-0159",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "Le zouglou est né au début des années 1990 dans quel milieu ?",
+   "choix": [
+    "Le milieu étudiant",
+    "Les pêcheurs",
+    "Les militaires",
+    "Les chefferies"
+   ],
+   "bonne": "Le milieu étudiant",
+   "explication": "Le zouglou naît chez les étudiants d'Abidjan vers 1990.",
+   "source": "https://fr.wikipedia.org/wiki/Zouglou"
+  },
+  {
+   "id": "CI-L001-0160",
+   "theme": "musique",
+   "difficulte": 1,
+   "question": "Quel groupe a chanté « Premier Gaou » ?",
+   "choix": [
+    "Magic System",
+    "Espoir 2000",
+    "Yodé et Siro",
+    "Les Garagistes"
+   ],
+   "bonne": "Magic System",
+   "explication": "Ce tube zouglou sorti en 1999 a fait connaître le groupe dans le monde.",
+   "source": "https://fr.wikipedia.org/wiki/Magic_System"
+  },
+  {
+   "id": "CI-L001-0161",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "Quel festival Magic System a-t-il créé à Anoumabo ?",
+   "choix": [
+    "Le FEMUA",
+    "Le MASA",
+    "Le FESPACO",
+    "L'Abissa"
+   ],
+   "bonne": "Le FEMUA",
+   "explication": "Le Festival des musiques urbaines d'Anoumabo est lancé en 2008.",
+   "source": "https://fr.wikipedia.org/wiki/Festival_des_musiques_urbaines_d'Anoumabo"
+  },
+  {
+   "id": "CI-L001-0162",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "Que signifie le sigle MASA ?",
+   "choix": [
+    "Marché des arts du spectacle d'Abidjan",
+    "Musique africaine sans accent",
+    "Maison des artistes du sud",
+    "Marché agricole d'Abidjan"
+   ],
+   "bonne": "Marché des arts du spectacle d'Abidjan",
+   "explication": "Créé en 1993, le MASA est un grand rendez-vous des arts de la scène.",
+   "source": "https://fr.wikipedia.org/wiki/Marché_des_arts_du_spectacle_d'Abidjan"
+  },
+  {
+   "id": "CI-L001-0163",
+   "theme": "musique",
+   "difficulte": 1,
+   "question": "Quel genre musical a rendu Alpha Blondy célèbre ?",
+   "choix": [
+    "Le reggae",
+    "Le zouglou",
+    "La rumba",
+    "Le coupé-décalé"
+   ],
+   "bonne": "Le reggae",
+   "explication": "Alpha Blondy est une figure majeure du reggae africain.",
+   "source": "https://fr.wikipedia.org/wiki/Alpha_Blondy"
+  },
+  {
+   "id": "CI-L001-0164",
+   "theme": "musique",
+   "difficulte": 3,
+   "question": "Quelle chanson d'Alpha Blondy (1982) dénonce une bavure policière ?",
+   "choix": [
+    "Brigadier Sabari",
+    "Jérusalem",
+    "Cocody Rock",
+    "Apartheid Is Nazism"
+   ],
+   "bonne": "Brigadier Sabari",
+   "explication": "Ce titre de son premier album l'a révélé.",
+   "source": "https://fr.wikipedia.org/wiki/Alpha_Blondy"
+  },
+  {
+   "id": "CI-L001-0165",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "Tiken Jah Fakoly est originaire de quelle ville ?",
+   "choix": [
+    "Odienné",
+    "Korhogo",
+    "Man",
+    "Bouaké"
+   ],
+   "bonne": "Odienné",
+   "explication": "Le chanteur de reggae est né à Odienné en 1968.",
+   "source": "https://fr.wikipedia.org/wiki/Tiken_Jah_Fakoly"
+  },
+  {
+   "id": "CI-L001-0166",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "Quel artiste est le père du ziglibithy ?",
+   "choix": [
+    "Ernesto Djédjé",
+    "Amédée Pierre",
+    "Meiway",
+    "Gadji Céli"
+   ],
+   "bonne": "Ernesto Djédjé",
+   "explication": "Ernesto Djédjé modernise des rythmes bété dans les années 1970.",
+   "source": "https://fr.wikipedia.org/wiki/Ernesto_Djédjé"
+  },
+  {
+   "id": "CI-L001-0167",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "Quel artiste surnommé « Yorobo » est mort en 2019 ?",
+   "choix": [
+    "DJ Arafat",
+    "Debordo Leekunfa",
+    "Serge Beynaud",
+    "Bebi Philip"
+   ],
+   "bonne": "DJ Arafat",
+   "explication": "Star du coupé-décalé, DJ Arafat meurt dans un accident de moto en août 2019.",
+   "source": "https://fr.wikipedia.org/wiki/DJ_Arafat"
+  },
+  {
+   "id": "CI-L001-0168",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "À quel style musical est associé Meiway ?",
+   "choix": [
+    "Le zoblazo",
+    "Le zouglou",
+    "Le reggae",
+    "Le ziglibithy"
+   ],
+   "bonne": "Le zoblazo",
+   "explication": "Meiway a popularisé le zoblazo, inspiré des rythmes du sud-est.",
+   "source": "https://fr.wikipedia.org/wiki/Meiway"
+  },
+  {
+   "id": "CI-L001-0169",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "Yodé et Siro sont un duo de quel style ?",
+   "choix": [
+    "Le zouglou",
+    "Le reggae",
+    "Le rap",
+    "Le zoblazo"
+   ],
+   "bonne": "Le zouglou",
+   "explication": "Le duo est connu pour ses textes engagés.",
+   "source": "https://fr.wikipedia.org/wiki/Yodé_et_Siro"
+  },
+  {
+   "id": "CI-L001-0170",
+   "theme": "musique",
+   "difficulte": 2,
+   "question": "De quel groupe de rap ivoire Didi B est-il issu ?",
+   "choix": [
+    "Kiff No Beat",
+    "Magic System",
+    "Espoir 2000",
+    "Les Garagistes"
+   ],
+   "bonne": "Kiff No Beat",
+   "explication": "Kiff No Beat est l'un des groupes phares du rap ivoire.",
+   "source": "https://fr.wikipedia.org/wiki/Kiff_No_Beat"
+  },
+  {
+   "id": "CI-L001-0171",
+   "theme": "musique",
+   "difficulte": 3,
+   "question": "Qu'est-ce que l'attoungblan ?",
+   "choix": [
+    "Un tambour parleur akan",
+    "Une flûte peule",
+    "Une harpe dan",
+    "Un xylophone sénoufo"
+   ],
+   "bonne": "Un tambour parleur akan",
+   "explication": "Ces tambours transmettent des messages et des devises.",
+   "source": "https://fr.wikipedia.org/wiki/Musique_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0172",
+   "theme": "musique",
+   "difficulte": 3,
+   "question": "Le Gbofé d'Afounkaha est la musique de quelle communauté ?",
+   "choix": [
+    "Les Tagbana",
+    "Les Gouro",
+    "Les Dan",
+    "Les Abron"
+   ],
+   "bonne": "Les Tagbana",
+   "explication": "Musique de trompes traversières, inscrite à l'UNESCO en 2008.",
+   "source": "https://ich.unesco.org/fr/RL/le-gbofe-dafounkaha-la-musique-des-trompes-traversaires-de-la-communaut-tagbana-00005"
+  },
+  {
+   "id": "CI-L001-0173",
+   "theme": "musique",
+   "difficulte": 3,
+   "question": "Quel instrument sénoufo est inscrit à l'UNESCO depuis 2012 ?",
+   "choix": [
+    "Le balafon",
+    "La kora",
+    "Le djembé",
+    "Le tambour parleur"
+   ],
+   "bonne": "Le balafon",
+   "explication": "L'inscription est partagée avec le Mali et le Burkina Faso.",
+   "source": "https://ich.unesco.org/fr/RL/les-pratiques-et-expressions-culturelles-liees-au-balafon-des-communautes-senoufo-du-mali-du-burkina-faso-et-de-cote-d-ivoire-00641"
+  },
+  {
+   "id": "CI-L001-0174",
+   "theme": "musique",
+   "difficulte": 3,
+   "question": "Quel titre de Douk Saga lance la vague coupé-décalé en 2003 ?",
+   "choix": [
+    "Sagacité",
+    "Premier Gaou",
+    "Zoblazo",
+    "Ambiance à l'africaine"
+   ],
+   "bonne": "Sagacité",
+   "explication": "« Sagacité » est le grand succès de la Jet Set.",
+   "source": "https://fr.wikipedia.org/wiki/Douk_Saga"
+  },
+  {
+   "id": "CI-L001-0175",
+   "theme": "cinema",
+   "difficulte": 3,
+   "question": "Qui a réalisé « La Femme au couteau » (1969) ?",
+   "choix": [
+    "Timité Bassori",
+    "Henri Duparc",
+    "Désiré Écaré",
+    "Roger Gnoan M'Bala"
+   ],
+   "bonne": "Timité Bassori",
+   "explication": "C'est l'un des premiers longs métrages ivoiriens.",
+   "source": "https://fr.wikipedia.org/wiki/Timité_Bassori"
+  },
+  {
+   "id": "CI-L001-0176",
+   "theme": "cinema",
+   "difficulte": 3,
+   "question": "Qui a réalisé « Visages de femmes » (1985) ?",
+   "choix": [
+    "Désiré Écaré",
+    "Timité Bassori",
+    "Henri Duparc",
+    "Philippe Lacôte"
+   ],
+   "bonne": "Désiré Écaré",
+   "explication": "Le film est présenté à la Semaine de la critique à Cannes.",
+   "source": "https://fr.wikipedia.org/wiki/Désiré_Écaré"
+  },
+  {
+   "id": "CI-L001-0177",
+   "theme": "cinema",
+   "difficulte": 2,
+   "question": "Qui a réalisé la comédie « Bal poussière » (1988) ?",
+   "choix": [
+    "Henri Duparc",
+    "Désiré Écaré",
+    "Roger Gnoan M'Bala",
+    "Owell Brown"
+   ],
+   "bonne": "Henri Duparc",
+   "explication": "Cette comédie sur la polygamie est un classique.",
+   "source": "https://fr.wikipedia.org/wiki/Henri_Duparc"
+  },
+  {
+   "id": "CI-L001-0178",
+   "theme": "cinema",
+   "difficulte": 3,
+   "question": "Quel film ivoirien remporte l'Étalon de Yennenga en 1993 ?",
+   "choix": [
+    "Au nom du Christ",
+    "Bal poussière",
+    "Visages de femmes",
+    "Run"
+   ],
+   "bonne": "Au nom du Christ",
+   "explication": "Le film de Roger Gnoan M'Bala est primé au FESPACO.",
+   "source": "https://fr.wikipedia.org/wiki/Roger_Gnoan_M'Bala"
+  },
+  {
+   "id": "CI-L001-0179",
+   "theme": "cinema",
+   "difficulte": 3,
+   "question": "Quel film de Kramo-Lanciné Fadika remporte l'Étalon de Yennenga en 1981 ?",
+   "choix": [
+    "Djeli",
+    "Bal poussière",
+    "La Femme au couteau",
+    "Au nom du Christ"
+   ],
+   "bonne": "Djeli",
+   "explication": "« Djeli » est le premier film ivoirien sacré au FESPACO.",
+   "source": "https://fr.wikipedia.org/wiki/Kramo-Lanciné_Fadika"
+  },
+  {
+   "id": "CI-L001-0180",
+   "theme": "cinema",
+   "difficulte": 2,
+   "question": "Dans quelle prison se déroule « La Nuit des rois » (2020) ?",
+   "choix": [
+    "La MACA",
+    "Grand-Bassam",
+    "Bouaké",
+    "Korhogo"
+   ],
+   "bonne": "La MACA",
+   "explication": "Le film de Philippe Lacôte se passe à la Maison d'arrêt et de correction d'Abidjan.",
+   "source": "https://fr.wikipedia.org/wiki/La_Nuit_des_rois_(film,_2020)"
+  },
+  {
+   "id": "CI-L001-0181",
+   "theme": "cinema",
+   "difficulte": 3,
+   "question": "Quel film de Philippe Lacôte est sélectionné à Cannes en 2014 ?",
+   "choix": [
+    "Run",
+    "La Nuit des rois",
+    "Bal poussière",
+    "Djeli"
+   ],
+   "bonne": "Run",
+   "explication": "« Run » est présenté dans la section Un certain regard.",
+   "source": "https://fr.wikipedia.org/wiki/Philippe_Lacôte"
+  },
+  {
+   "id": "CI-L001-0182",
+   "theme": "cinema",
+   "difficulte": 2,
+   "question": "Quelle actrice a créé la série « Ma famille » ?",
+   "choix": [
+    "Akissi Delta",
+    "Marguerite Abouet",
+    "Naky Sy Savané",
+    "Bienvenue Neba"
+   ],
+   "bonne": "Akissi Delta",
+   "explication": "La série, lancée en 2002, a connu un grand succès en Afrique.",
+   "source": "https://fr.wikipedia.org/wiki/Akissi_Delta"
+  },
+  {
+   "id": "CI-L001-0183",
+   "theme": "cinema",
+   "difficulte": 3,
+   "question": "Quel acteur né à Abidjan reçoit le César du meilleur espoir en 1987 ?",
+   "choix": [
+    "Isaach de Bankolé",
+    "Hubert Koundé",
+    "Eriq Ebouaney",
+    "Sidiki Bakaba"
+   ],
+   "bonne": "Isaach de Bankolé",
+   "explication": "Il est récompensé pour « Black mic-mac ».",
+   "source": "https://fr.wikipedia.org/wiki/Isaach_de_Bankolé"
+  },
+  {
+   "id": "CI-L001-0184",
+   "theme": "cinema",
+   "difficulte": 2,
+   "question": "« Aya de Yopougon » est d'abord…",
+   "choix": [
+    "Une bande dessinée",
+    "Une pièce de théâtre",
+    "Un roman policier",
+    "Une chanson"
+   ],
+   "bonne": "Une bande dessinée",
+   "explication": "La BD de Marguerite Abouet et Clément Oubrerie est adaptée au cinéma en 2013.",
+   "source": "https://fr.wikipedia.org/wiki/Aya_de_Yopougon"
+  },
+  {
+   "id": "CI-L001-0185",
+   "theme": "litterature",
+   "difficulte": 2,
+   "question": "Qui a écrit « Les Soleils des indépendances » (1968) ?",
+   "choix": [
+    "Ahmadou Kourouma",
+    "Bernard Dadié",
+    "Amadou Koné",
+    "Jean-Marie Adiaffi"
+   ],
+   "bonne": "Ahmadou Kourouma",
+   "explication": "Ce roman suit Fama, prince malinké déchu après les indépendances.",
+   "source": "https://fr.wikipedia.org/wiki/Ahmadou_Kourouma"
+  },
+  {
+   "id": "CI-L001-0186",
+   "theme": "litterature",
+   "difficulte": 2,
+   "question": "Quel roman de Kourouma reçoit le prix Renaudot en 2000 ?",
+   "choix": [
+    "Allah n'est pas obligé",
+    "Monnè, outrages et défis",
+    "Les Soleils des indépendances",
+    "Quand on refuse on dit non"
+   ],
+   "bonne": "Allah n'est pas obligé",
+   "explication": "Le roman raconte l'histoire d'un enfant-soldat.",
+   "source": "https://fr.wikipedia.org/wiki/Ahmadou_Kourouma"
+  },
+  {
+   "id": "CI-L001-0187",
+   "theme": "litterature",
+   "difficulte": 3,
+   "question": "Quel roman d'Ahmadou Kourouma paraît en 1998 ?",
+   "choix": [
+    "En attendant le vote des bêtes sauvages",
+    "Allah n'est pas obligé",
+    "Climbié",
+    "Les Frasques d'Ebinto"
+   ],
+   "bonne": "En attendant le vote des bêtes sauvages",
+   "explication": "Il y dépeint un dictateur à travers un récit de chasseurs.",
+   "source": "https://fr.wikipedia.org/wiki/Ahmadou_Kourouma"
+  },
+  {
+   "id": "CI-L001-0188",
+   "theme": "litterature",
+   "difficulte": 2,
+   "question": "Qui a écrit « Climbié » (1956) ?",
+   "choix": [
+    "Bernard Dadié",
+    "Ahmadou Kourouma",
+    "Véronique Tadjo",
+    "Gauz"
+   ],
+   "bonne": "Bernard Dadié",
+   "explication": "Ce récit autobiographique est un classique de la littérature ivoirienne.",
+   "source": "https://fr.wikipedia.org/wiki/Bernard_Binlin_Dadié"
+  },
+  {
+   "id": "CI-L001-0189",
+   "theme": "litterature",
+   "difficulte": 2,
+   "question": "Quel recueil de contes Bernard Dadié publie-t-il en 1955 ?",
+   "choix": [
+    "Le Pagne noir",
+    "Climbié",
+    "Reine Pokou",
+    "Debout-Payé"
+   ],
+   "bonne": "Le Pagne noir",
+   "explication": "« Le Pagne noir » est étudié dans de nombreuses écoles d'Afrique francophone.",
+   "source": "https://fr.wikipedia.org/wiki/Bernard_Binlin_Dadié"
+  },
+  {
+   "id": "CI-L001-0190",
+   "theme": "litterature",
+   "difficulte": 3,
+   "question": "Pour quel livre Véronique Tadjo reçoit-elle le Grand prix littéraire d'Afrique noire 2005 ?",
+   "choix": [
+    "Reine Pokou",
+    "Loin de mon père",
+    "L'Ombre d'Imana",
+    "Latérite"
+   ],
+   "bonne": "Reine Pokou",
+   "explication": "Elle y revisite la légende fondatrice du peuple baoulé.",
+   "source": "https://fr.wikipedia.org/wiki/Véronique_Tadjo"
+  },
+  {
+   "id": "CI-L001-0191",
+   "theme": "litterature",
+   "difficulte": 2,
+   "question": "Qui a écrit le scénario de la BD « Aya de Yopougon » ?",
+   "choix": [
+    "Marguerite Abouet",
+    "Véronique Tadjo",
+    "Tanella Boni",
+    "Akissi Delta"
+   ],
+   "bonne": "Marguerite Abouet",
+   "explication": "Clément Oubrerie en signe les dessins.",
+   "source": "https://fr.wikipedia.org/wiki/Marguerite_Abouet"
+  },
+  {
+   "id": "CI-L001-0192",
+   "theme": "litterature",
+   "difficulte": 3,
+   "question": "Qui a écrit « La Carte d'identité » (1980) ?",
+   "choix": [
+    "Jean-Marie Adiaffi",
+    "Bernard Dadié",
+    "Amadou Koné",
+    "Bernard Zadi Zaourou"
+   ],
+   "bonne": "Jean-Marie Adiaffi",
+   "explication": "Le roman suit un prince agni humilié par l'administration coloniale.",
+   "source": "https://fr.wikipedia.org/wiki/Jean-Marie_Adiaffi"
+  },
+  {
+   "id": "CI-L001-0193",
+   "theme": "litterature",
+   "difficulte": 3,
+   "question": "Quelle esthétique littéraire est associée à Bernard Zadi Zaourou ?",
+   "choix": [
+    "Le didiga",
+    "Le zouglou",
+    "La négritude",
+    "Le nouchi"
+   ],
+   "bonne": "Le didiga",
+   "explication": "Le didiga s'inspire de l'art des chasseurs bété.",
+   "source": "https://fr.wikipedia.org/wiki/Bernard_Zadi_Zaourou"
+  },
+  {
+   "id": "CI-L001-0194",
+   "theme": "litterature",
+   "difficulte": 3,
+   "question": "Qui a écrit « Les Frasques d'Ebinto » ?",
+   "choix": [
+    "Amadou Koné",
+    "Ahmadou Kourouma",
+    "Jean-Marie Adiaffi",
+    "Gauz"
+   ],
+   "bonne": "Amadou Koné",
+   "explication": "Ce roman d'Amadou Koné est très lu au collège.",
+   "source": "https://fr.wikipedia.org/wiki/Amadou_Koné_(écrivain)"
+  },
+  {
+   "id": "CI-L001-0195",
+   "theme": "litterature",
+   "difficulte": 3,
+   "question": "Quel roman de Gauz (2014) raconte la vie de vigiles à Paris ?",
+   "choix": [
+    "Debout-Payé",
+    "Climbié",
+    "Le Pagne noir",
+    "La Carte d'identité"
+   ],
+   "bonne": "Debout-Payé",
+   "explication": "Le titre reprend une expression désignant le métier de vigile.",
+   "source": "https://fr.wikipedia.org/wiki/Gauz"
+  },
+  {
+   "id": "CI-L001-0196",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "En quelle année les Éléphants remportent-ils leur première CAN ?",
+   "choix": [
+    "1992",
+    "1984",
+    "2006",
+    "2015"
+   ],
+   "bonne": "1992",
+   "explication": "Au Sénégal, ils battent le Ghana aux tirs au but.",
+   "source": "https://fr.wikipedia.org/wiki/Coupe_d'Afrique_des_nations_de_football_1992"
+  },
+  {
+   "id": "CI-L001-0197",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Contre quel pays les Éléphants gagnent-ils la finale de la CAN 2015 ?",
+   "choix": [
+    "Le Ghana",
+    "Le Nigeria",
+    "Le Cameroun",
+    "L'Égypte"
+   ],
+   "bonne": "Le Ghana",
+   "explication": "Victoire aux tirs au but en Guinée équatoriale.",
+   "source": "https://fr.wikipedia.org/wiki/Coupe_d'Afrique_des_nations_de_football_2015"
+  },
+  {
+   "id": "CI-L001-0198",
+   "theme": "sport",
+   "difficulte": 1,
+   "question": "Contre qui les Éléphants gagnent-ils la finale de la CAN 2023 (jouée en 2024) ?",
+   "choix": [
+    "Le Nigeria",
+    "Le Ghana",
+    "L'Afrique du Sud",
+    "Le Maroc"
+   ],
+   "bonne": "Le Nigeria",
+   "explication": "Victoire 2-1 le 11 février 2024 à Ebimpé.",
+   "source": "https://fr.wikipedia.org/wiki/Coupe_d'Afrique_des_nations_de_football_2023"
+  },
+  {
+   "id": "CI-L001-0199",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Qui marque le but de la victoire en finale de la CAN 2023 ?",
+   "choix": [
+    "Sébastien Haller",
+    "Franck Kessié",
+    "Simon Adingra",
+    "Seko Fofana"
+   ],
+   "bonne": "Sébastien Haller",
+   "explication": "Haller marque à la 81e minute contre le Nigeria.",
+   "source": "https://fr.wikipedia.org/wiki/Sébastien_Haller"
+  },
+  {
+   "id": "CI-L001-0200",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Quel sélectionneur mène les Éléphants au titre de la CAN 2023 ?",
+   "choix": [
+    "Emerse Faé",
+    "Jean-Louis Gasset",
+    "Hervé Renard",
+    "Patrice Beaumelle"
+   ],
+   "bonne": "Emerse Faé",
+   "explication": "Intérimaire en cours de tournoi, il remporte le titre.",
+   "source": "https://fr.wikipedia.org/wiki/Emerse_Faé"
+  },
+  {
+   "id": "CI-L001-0201",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Dans quel stade se joue la finale de la CAN 2023 ?",
+   "choix": [
+    "Le stade Alassane-Ouattara d'Ebimpé",
+    "Le stade Félix-Houphouët-Boigny",
+    "Le stade de la Paix de Bouaké",
+    "Le stade Amadou-Gon-Coulibaly"
+   ],
+   "bonne": "Le stade Alassane-Ouattara d'Ebimpé",
+   "explication": "Le stade olympique d'Ebimpé accueille la finale.",
+   "source": "https://fr.wikipedia.org/wiki/Stade_olympique_Alassane-Ouattara"
+  },
+  {
+   "id": "CI-L001-0202",
+   "theme": "sport",
+   "difficulte": 3,
+   "question": "Avant 2023, quelle CAN la Côte d'Ivoire a-t-elle organisée ?",
+   "choix": [
+    "1984",
+    "1992",
+    "2000",
+    "2010"
+   ],
+   "bonne": "1984",
+   "explication": "La CAN 1984 se joue à Abidjan et Bouaké.",
+   "source": "https://fr.wikipedia.org/wiki/Coupe_d'Afrique_des_nations_de_football_1984"
+  },
+  {
+   "id": "CI-L001-0203",
+   "theme": "sport",
+   "difficulte": 1,
+   "question": "Qui est le meilleur buteur de l'histoire de la sélection ivoirienne ?",
+   "choix": [
+    "Didier Drogba",
+    "Gervinho",
+    "Salomon Kalou",
+    "Sébastien Haller"
+   ],
+   "bonne": "Didier Drogba",
+   "explication": "Drogba a marqué 65 buts en sélection.",
+   "source": "https://fr.wikipedia.org/wiki/Didier_Drogba"
+  },
+  {
+   "id": "CI-L001-0204",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Avec quel club Drogba gagne-t-il la Ligue des champions en 2012 ?",
+   "choix": [
+    "Chelsea",
+    "Marseille",
+    "Galatasaray",
+    "Manchester City"
+   ],
+   "bonne": "Chelsea",
+   "explication": "Il marque l'égalisation puis le tir au but décisif en finale.",
+   "source": "https://fr.wikipedia.org/wiki/Didier_Drogba"
+  },
+  {
+   "id": "CI-L001-0205",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "En quelle année les Éléphants disputent-ils leur première Coupe du monde ?",
+   "choix": [
+    "2006",
+    "1998",
+    "2002",
+    "2010"
+   ],
+   "bonne": "2006",
+   "explication": "En Allemagne, en 2006.",
+   "source": "https://fr.wikipedia.org/wiki/Équipe_de_Côte_d'Ivoire_de_football"
+  },
+  {
+   "id": "CI-L001-0206",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Combien de fois Yaya Touré a-t-il été Ballon d'or africain (CAF) ?",
+   "choix": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "bonne": "4",
+   "explication": "Il le remporte quatre fois de suite, de 2011 à 2014.",
+   "source": "https://fr.wikipedia.org/wiki/Yaya_Touré"
+  },
+  {
+   "id": "CI-L001-0207",
+   "theme": "sport",
+   "difficulte": 3,
+   "question": "Combien de fois Didier Drogba a-t-il remporté le Ballon d'or africain ?",
+   "choix": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "bonne": "2",
+   "explication": "En 2006 et 2009.",
+   "source": "https://fr.wikipedia.org/wiki/Didier_Drogba"
+  },
+  {
+   "id": "CI-L001-0208",
+   "theme": "sport",
+   "difficulte": 1,
+   "question": "Dans quelle discipline Marie-Josée Ta Lou s'est-elle illustrée ?",
+   "choix": [
+    "Le sprint",
+    "Le marathon",
+    "La natation",
+    "Le judo"
+   ],
+   "bonne": "Le sprint",
+   "explication": "Elle est plusieurs fois médaillée mondiale sur 100 m et 200 m.",
+   "source": "https://fr.wikipedia.org/wiki/Marie-Josée_Ta_Lou"
+  },
+  {
+   "id": "CI-L001-0209",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Qui remporte le premier titre olympique ivoirien, en 2016 ?",
+   "choix": [
+    "Cheick Sallah Cissé",
+    "Ruth Gbagbi",
+    "Murielle Ahouré",
+    "Gabriel Tiacoh"
+   ],
+   "bonne": "Cheick Sallah Cissé",
+   "explication": "Il est sacré en taekwondo (-80 kg) à Rio.",
+   "source": "https://fr.wikipedia.org/wiki/Cheick_Sallah_Cissé"
+  },
+  {
+   "id": "CI-L001-0210",
+   "theme": "sport",
+   "difficulte": 3,
+   "question": "Qui remporte la première médaille olympique ivoirienne, en 1984 ?",
+   "choix": [
+    "Gabriel Tiacoh",
+    "Cheick Sallah Cissé",
+    "Murielle Ahouré",
+    "Marie-Josée Ta Lou"
+   ],
+   "bonne": "Gabriel Tiacoh",
+   "explication": "Argent sur 400 m aux Jeux de Los Angeles.",
+   "source": "https://fr.wikipedia.org/wiki/Gabriel_Tiacoh"
+  },
+  {
+   "id": "CI-L001-0211",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Quel club ivoirien remporte la Ligue des champions de la CAF en 1998 ?",
+   "choix": [
+    "L'ASEC Mimosas",
+    "L'Africa Sports",
+    "Le Stade d'Abidjan",
+    "Le Séwé Sport"
+   ],
+   "bonne": "L'ASEC Mimosas",
+   "explication": "L'ASEC bat la Dynamos de Harare en finale.",
+   "source": "https://fr.wikipedia.org/wiki/ASEC_Mimosas"
+  },
+  {
+   "id": "CI-L001-0212",
+   "theme": "sport",
+   "difficulte": 1,
+   "question": "Quel est le surnom de l'équipe nationale de football ?",
+   "choix": [
+    "Les Éléphants",
+    "Les Lions",
+    "Les Aigles",
+    "Les Étalons"
+   ],
+   "bonne": "Les Éléphants",
+   "explication": "L'éléphant est aussi l'emblème du pays.",
+   "source": "https://fr.wikipedia.org/wiki/Équipe_de_Côte_d'Ivoire_de_football"
+  },
+  {
+   "id": "CI-L001-0213",
+   "theme": "sport",
+   "difficulte": 2,
+   "question": "Quel est le frère aîné de Yaya Touré, lui aussi international ?",
+   "choix": [
+    "Kolo Touré",
+    "Abdoul Razak",
+    "Didier Zokora",
+    "Cheick Tioté"
+   ],
+   "bonne": "Kolo Touré",
+   "explication": "Kolo Touré a joué notamment à Arsenal et Manchester City.",
+   "source": "https://fr.wikipedia.org/wiki/Kolo_Touré"
+  },
+  {
+   "id": "CI-L001-0214",
+   "theme": "sport",
+   "difficulte": 3,
+   "question": "Quel attaquant marque cinq buts en un match de CAN en 1970 ?",
+   "choix": [
+    "Laurent Pokou",
+    "Didier Drogba",
+    "Joël Tiéhi",
+    "Abdoulaye Traoré"
+   ],
+   "bonne": "Laurent Pokou",
+   "explication": "Il réussit ce quintuplé contre l'Éthiopie.",
+   "source": "https://fr.wikipedia.org/wiki/Laurent_Pokou"
+  },
+  {
+   "id": "CI-L001-0215",
+   "theme": "sport",
+   "difficulte": 3,
+   "question": "Entre 2006 et 2014, combien de Coupes du monde consécutives les Éléphants jouent-ils ?",
+   "choix": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "bonne": "3",
+   "explication": "2006, 2010 et 2014.",
+   "source": "https://fr.wikipedia.org/wiki/Équipe_de_Côte_d'Ivoire_de_football"
+  },
+  {
+   "id": "CI-L001-0216",
+   "theme": "economie",
+   "difficulte": 1,
+   "question": "De quel produit la Côte d'Ivoire est-elle le premier producteur mondial ?",
+   "choix": [
+    "Le cacao",
+    "Le café",
+    "Le coton",
+    "Le pétrole"
+   ],
+   "bonne": "Le cacao",
+   "explication": "Elle fournit environ 40 % du cacao mondial.",
+   "source": "https://fr.wikipedia.org/wiki/Cacao"
+  },
+  {
+   "id": "CI-L001-0217",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Depuis les années 2010, de quelle noix le pays est-il le premier producteur mondial ?",
+   "choix": [
+    "La noix de cajou",
+    "La noix de coco",
+    "La noix de cola",
+    "La noix de karité"
+   ],
+   "bonne": "La noix de cajou",
+   "explication": "Le pays est le premier producteur mondial de noix de cajou brute.",
+   "source": "https://fr.wikipedia.org/wiki/Noix_de_cajou"
+  },
+  {
+   "id": "CI-L001-0218",
+   "theme": "economie",
+   "difficulte": 1,
+   "question": "Quelle monnaie utilise-t-on en Côte d'Ivoire ?",
+   "choix": [
+    "Le franc CFA",
+    "Le cedi",
+    "Le naira",
+    "Le dalasi"
+   ],
+   "bonne": "Le franc CFA",
+   "explication": "Le franc CFA (XOF) est commun aux pays de l'UEMOA.",
+   "source": "https://fr.wikipedia.org/wiki/Franc_CFA"
+  },
+  {
+   "id": "CI-L001-0219",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Où se trouve le siège de la BCEAO ?",
+   "choix": [
+    "Dakar",
+    "Abidjan",
+    "Ouagadougou",
+    "Lomé"
+   ],
+   "bonne": "Dakar",
+   "explication": "La banque centrale des États de l'Afrique de l'Ouest siège à Dakar.",
+   "source": "https://fr.wikipedia.org/wiki/Banque_centrale_des_États_de_l'Afrique_de_l'Ouest"
+  },
+  {
+   "id": "CI-L001-0220",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Où se trouve le siège de la BRVM, bourse régionale ?",
+   "choix": [
+    "Abidjan",
+    "Dakar",
+    "Bamako",
+    "Cotonou"
+   ],
+   "bonne": "Abidjan",
+   "explication": "La Bourse régionale des valeurs mobilières est basée à Abidjan.",
+   "source": "https://fr.wikipedia.org/wiki/Bourse_régionale_des_valeurs_mobilières"
+  },
+  {
+   "id": "CI-L001-0221",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Quelle institution panafricaine a son siège à Abidjan ?",
+   "choix": [
+    "La BAD",
+    "La BCEAO",
+    "La CEDEAO",
+    "L'Union africaine"
+   ],
+   "bonne": "La BAD",
+   "explication": "La Banque africaine de développement est revenue à Abidjan en 2014.",
+   "source": "https://fr.wikipedia.org/wiki/Banque_africaine_de_développement"
+  },
+  {
+   "id": "CI-L001-0222",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Quel arbre à caoutchouc fait du pays le 1er producteur africain ?",
+   "choix": [
+    "L'hévéa",
+    "Le karité",
+    "Le fromager",
+    "Le baobab"
+   ],
+   "bonne": "L'hévéa",
+   "explication": "L'hévéa est largement cultivé dans le sud du pays.",
+   "source": "https://fr.wikipedia.org/wiki/Hévéa"
+  },
+  {
+   "id": "CI-L001-0223",
+   "theme": "economie",
+   "difficulte": 3,
+   "question": "Quel gisement pétrolier découvert au large en 2021 porte un nom d'animal ?",
+   "choix": [
+    "Baleine",
+    "Requin",
+    "Dauphin",
+    "Espadon"
+   ],
+   "bonne": "Baleine",
+   "explication": "Le champ Baleine est découvert par Eni en 2021.",
+   "source": "https://fr.wikipedia.org/wiki/Économie_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0224",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Comment surnomme-t-on la forte croissance des années 1960-1970 ?",
+   "choix": [
+    "Le miracle ivoirien",
+    "Le boom lagunaire",
+    "La révolution verte",
+    "L'âge d'or du cacao"
+   ],
+   "bonne": "Le miracle ivoirien",
+   "explication": "La croissance est alors portée par le café et le cacao.",
+   "source": "https://fr.wikipedia.org/wiki/Miracle_ivoirien"
+  },
+  {
+   "id": "CI-L001-0225",
+   "theme": "economie",
+   "difficulte": 3,
+   "question": "Quel organisme régule la filière café-cacao depuis 2012 ?",
+   "choix": [
+    "Le Conseil du café-cacao",
+    "La CIE",
+    "La SODECI",
+    "La BRVM"
+   ],
+   "bonne": "Le Conseil du café-cacao",
+   "explication": "Il fixe notamment le prix garanti aux producteurs.",
+   "source": "https://fr.wikipedia.org/wiki/Conseil_du_café-cacao"
+  },
+  {
+   "id": "CI-L001-0226",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Quelle fibre textile est surtout cultivée dans le nord du pays ?",
+   "choix": [
+    "Le coton",
+    "Le lin",
+    "Le jute",
+    "Le sisal"
+   ],
+   "bonne": "Le coton",
+   "explication": "Le coton est cultivé en savane, autour de Korhogo notamment.",
+   "source": "https://fr.wikipedia.org/wiki/Économie_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0227",
+   "theme": "economie",
+   "difficulte": 3,
+   "question": "Où se trouve la Société ivoirienne de raffinage (SIR) ?",
+   "choix": [
+    "À Vridi, Abidjan",
+    "À San-Pédro",
+    "À Bouaké",
+    "À Jacqueville"
+   ],
+   "bonne": "À Vridi, Abidjan",
+   "explication": "La raffinerie est installée dans la zone portuaire de Vridi.",
+   "source": "https://fr.wikipedia.org/wiki/Société_ivoirienne_de_raffinage"
+  },
+  {
+   "id": "CI-L001-0228",
+   "theme": "economie",
+   "difficulte": 1,
+   "question": "Quelle société distribue l'électricité en Côte d'Ivoire ?",
+   "choix": [
+    "La CIE",
+    "La SODECI",
+    "La SOTRA",
+    "La SIR"
+   ],
+   "bonne": "La CIE",
+   "explication": "La Compagnie ivoirienne d'électricité gère la distribution.",
+   "source": "https://fr.wikipedia.org/wiki/Compagnie_ivoirienne_d'électricité"
+  },
+  {
+   "id": "CI-L001-0229",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Quelle société distribue l'eau potable en Côte d'Ivoire ?",
+   "choix": [
+    "La SODECI",
+    "La CIE",
+    "La SOTRA",
+    "La SIR"
+   ],
+   "bonne": "La SODECI",
+   "explication": "La Société de distribution d'eau de Côte d'Ivoire est créée en 1959.",
+   "source": "https://fr.wikipedia.org/wiki/SODECI"
+  },
+  {
+   "id": "CI-L001-0230",
+   "theme": "economie",
+   "difficulte": 2,
+   "question": "Quel est le code international du franc CFA d'Afrique de l'Ouest ?",
+   "choix": [
+    "XOF",
+    "XAF",
+    "CFA",
+    "FCF"
+   ],
+   "bonne": "XOF",
+   "explication": "XAF désigne le franc CFA d'Afrique centrale.",
+   "source": "https://fr.wikipedia.org/wiki/Franc_CFA"
+  },
+  {
+   "id": "CI-L001-0231",
+   "theme": "nature",
+   "difficulte": 1,
+   "question": "Quel animal est l'emblème national ?",
+   "choix": [
+    "L'éléphant",
+    "Le lion",
+    "Le léopard",
+    "L'hippopotame"
+   ],
+   "bonne": "L'éléphant",
+   "explication": "Il figure sur les armoiries et a donné son surnom aux équipes nationales.",
+   "source": "https://fr.wikipedia.org/wiki/Armoiries_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0232",
+   "theme": "nature",
+   "difficulte": 2,
+   "question": "Quel petit hippopotame vit dans la forêt de Taï ?",
+   "choix": [
+    "L'hippopotame pygmée",
+    "Le potamochère",
+    "Le lamantin",
+    "L'hylochère"
+   ],
+   "bonne": "L'hippopotame pygmée",
+   "explication": "Espèce rare, il vit dans les forêts du Liberia et de l'ouest ivoirien.",
+   "source": "https://fr.wikipedia.org/wiki/Hippopotame_pygmée"
+  },
+  {
+   "id": "CI-L001-0233",
+   "theme": "nature",
+   "difficulte": 2,
+   "question": "Que font les chimpanzés de Taï, observés par les chercheurs ?",
+   "choix": [
+    "Ils cassent des noix avec des pierres",
+    "Ils pêchent au filet",
+    "Ils construisent des barrages",
+    "Ils plantent des graines"
+   ],
+   "bonne": "Ils cassent des noix avec des pierres",
+   "explication": "L'usage d'outils par ces chimpanzés est étudié depuis les années 1970.",
+   "source": "https://fr.wikipedia.org/wiki/Chimpanzé"
+  },
+  {
+   "id": "CI-L001-0234",
+   "theme": "nature",
+   "difficulte": 3,
+   "question": "Quel mammifère aquatique herbivore vit dans certaines lagunes ?",
+   "choix": [
+    "Le lamantin",
+    "Le dauphin",
+    "Le phoque",
+    "La loutre"
+   ],
+   "bonne": "Le lamantin",
+   "explication": "Le lamantin d'Afrique est une espèce protégée.",
+   "source": "https://fr.wikipedia.org/wiki/Lamantin_d'Afrique"
+  },
+  {
+   "id": "CI-L001-0235",
+   "theme": "nature",
+   "difficulte": 2,
+   "question": "Quelle forêt devenue parc national se trouve au cœur d'Abidjan ?",
+   "choix": [
+    "Le Banco",
+    "Taï",
+    "La Marahoué",
+    "Azagny"
+   ],
+   "bonne": "Le Banco",
+   "explication": "Le parc national du Banco protège une forêt primaire en pleine ville.",
+   "source": "https://fr.wikipedia.org/wiki/Parc_national_du_Banco"
+  },
+  {
+   "id": "CI-L001-0236",
+   "theme": "nature",
+   "difficulte": 3,
+   "question": "Près de quelle ville se trouve le parc national d'Azagny ?",
+   "choix": [
+    "Grand-Lahou",
+    "Assinie",
+    "Sassandra",
+    "Tabou"
+   ],
+   "bonne": "Grand-Lahou",
+   "explication": "Ce parc côtier abrite marécages, éléphants et oiseaux.",
+   "source": "https://fr.wikipedia.org/wiki/Parc_national_d'Azagny"
+  },
+  {
+   "id": "CI-L001-0237",
+   "theme": "nature",
+   "difficulte": 3,
+   "question": "Depuis quelle année le parc de Taï est-il au patrimoine mondial ?",
+   "choix": [
+    "1982",
+    "1972",
+    "1992",
+    "2002"
+   ],
+   "bonne": "1982",
+   "explication": "Il est inscrit pour ses forêts primaires et sa faune.",
+   "source": "https://whc.unesco.org/fr/list/195"
+  },
+  {
+   "id": "CI-L001-0238",
+   "theme": "nature",
+   "difficulte": 3,
+   "question": "Dans quelle lagune se trouve le parc national des îles Ehotilé ?",
+   "choix": [
+    "La lagune Aby",
+    "La lagune Ébrié",
+    "La lagune Tadio",
+    "La lagune de Fresco"
+   ],
+   "bonne": "La lagune Aby",
+   "explication": "Ces îles abritent des sites archéologiques et une riche faune.",
+   "source": "https://fr.wikipedia.org/wiki/Parc_national_des_îles_Ehotilé"
+  },
+  {
+   "id": "CI-L001-0239",
+   "theme": "nature",
+   "difficulte": 2,
+   "question": "Quel arbre géant, souvent sacré au village, est aussi appelé kapokier ?",
+   "choix": [
+    "Le fromager",
+    "Le baobab",
+    "L'iroko",
+    "L'acajou"
+   ],
+   "bonne": "Le fromager",
+   "explication": "Ses fruits contiennent le kapok, une fibre légère.",
+   "source": "https://fr.wikipedia.org/wiki/Fromager"
+  },
+  {
+   "id": "CI-L001-0240",
+   "theme": "nature",
+   "difficulte": 2,
+   "question": "Dans le sud, quand a lieu la grande saison des pluies ?",
+   "choix": [
+    "D'avril à juillet",
+    "De décembre à février",
+    "En août",
+    "D'octobre à novembre"
+   ],
+   "bonne": "D'avril à juillet",
+   "explication": "Le sud connaît deux saisons des pluies, la grande d'avril à juillet.",
+   "source": "https://fr.wikipedia.org/wiki/Climat_de_la_Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0241",
+   "theme": "nature",
+   "difficulte": 2,
+   "question": "Quels arbres forment la mangrove des lagunes ?",
+   "choix": [
+    "Les palétuviers",
+    "Les baobabs",
+    "Les fromagers",
+    "Les tecks"
+   ],
+   "bonne": "Les palétuviers",
+   "explication": "Leurs racines-échasses supportent l'eau salée.",
+   "source": "https://fr.wikipedia.org/wiki/Mangrove"
+  },
+  {
+   "id": "CI-L001-0242",
+   "theme": "nature",
+   "difficulte": 1,
+   "question": "Comment s'appelle le vent sec et poussiéreux de décembre-janvier ?",
+   "choix": [
+    "L'harmattan",
+    "Le mistral",
+    "Le sirocco",
+    "La mousson"
+   ],
+   "bonne": "L'harmattan",
+   "explication": "L'harmattan souffle du Sahara pendant la saison sèche.",
+   "source": "https://fr.wikipedia.org/wiki/Harmattan"
+  },
+  {
+   "id": "CI-L001-0243",
+   "theme": "nature",
+   "difficulte": 1,
+   "question": "Comment appelle-t-on le fruit du cacaoyer ?",
+   "choix": [
+    "La cabosse",
+    "La gousse",
+    "Le régime",
+    "La grappe"
+   ],
+   "bonne": "La cabosse",
+   "explication": "La cabosse contient les fèves entourées de pulpe.",
+   "source": "https://fr.wikipedia.org/wiki/Cabosse"
+  },
+  {
+   "id": "CI-L001-0244",
+   "theme": "quotidien",
+   "difficulte": 1,
+   "question": "À Abidjan, qu'est-ce qu'un « gbaka » ?",
+   "choix": [
+    "Un minibus de transport",
+    "Un plat de manioc",
+    "Un pagne",
+    "Une danse"
+   ],
+   "bonne": "Un minibus de transport",
+   "explication": "Les gbakas relient les communes, souvent bondés.",
+   "source": "https://fr.wikipedia.org/wiki/Abidjan"
+  },
+  {
+   "id": "CI-L001-0245",
+   "theme": "quotidien",
+   "difficulte": 1,
+   "question": "À Abidjan, qu'est-ce qu'un « wôrô-wôrô » ?",
+   "choix": [
+    "Un taxi collectif",
+    "Une boisson",
+    "Un marché",
+    "Une chanson"
+   ],
+   "bonne": "Un taxi collectif",
+   "explication": "Ces taxis partagés circulent dans une commune.",
+   "source": "https://fr.wikipedia.org/wiki/Abidjan"
+  },
+  {
+   "id": "CI-L001-0246",
+   "theme": "quotidien",
+   "difficulte": 2,
+   "question": "De quelle couleur sont les taxis compteurs à Abidjan ?",
+   "choix": [
+    "Orange",
+    "Jaune",
+    "Vert",
+    "Bleu"
+   ],
+   "bonne": "Orange",
+   "explication": "Les taxis compteurs abidjanais sont orange.",
+   "source": "https://fr.wikipedia.org/wiki/Abidjan"
+  },
+  {
+   "id": "CI-L001-0247",
+   "theme": "quotidien",
+   "difficulte": 1,
+   "question": "Quelle société exploite les bus publics d'Abidjan ?",
+   "choix": [
+    "La SOTRA",
+    "La CIE",
+    "La SODECI",
+    "La SIR"
+   ],
+   "bonne": "La SOTRA",
+   "explication": "La Société des transports abidjanais gère aussi des bateaux-bus.",
+   "source": "https://fr.wikipedia.org/wiki/Société_des_transports_abidjanais"
+  },
+  {
+   "id": "CI-L001-0248",
+   "theme": "quotidien",
+   "difficulte": 3,
+   "question": "Depuis 2021, combien de chiffres comptent les numéros de téléphone ?",
+   "choix": [
+    "10",
+    "8",
+    "9",
+    "12"
+   ],
+   "bonne": "10",
+   "explication": "Le passage à 10 chiffres a lieu le 31 janvier 2021.",
+   "source": "https://fr.wikipedia.org/wiki/Côte_d'Ivoire"
+  },
+  {
+   "id": "CI-L001-0249",
+   "theme": "quotidien",
+   "difficulte": 1,
+   "question": "Quel est le domaine internet national de la Côte d'Ivoire ?",
+   "choix": [
+    ".ci",
+    ".ic",
+    ".cv",
+    ".civ"
+   ],
+   "bonne": ".ci",
+   "explication": "Le domaine .ci est géré localement.",
+   "source": "https://fr.wikipedia.org/wiki/.ci"
+  },
+  {
+   "id": "CI-L001-0250",
+   "theme": "quotidien",
+   "difficulte": 1,
+   "question": "Quel est le sigle de la radiotélévision publique ?",
+   "choix": [
+    "RTI",
+    "ORTB",
+    "RTS",
+    "ORTM"
+   ],
+   "bonne": "RTI",
+   "explication": "La Radiodiffusion télévision ivoirienne.",
+   "source": "https://fr.wikipedia.org/wiki/Radiodiffusion_télévision_ivoirienne"
+  },
+  {
+   "id": "CI-L001-0251",
+   "theme": "quotidien",
+   "difficulte": 2,
+   "question": "Quel quotidien d'État est fondé en 1964 ?",
+   "choix": [
+    "Fraternité Matin",
+    "Le Patriote",
+    "Notre Voie",
+    "Soir Info"
+   ],
+   "bonne": "Fraternité Matin",
+   "explication": "« Fraternité Matin » est le plus ancien quotidien du pays.",
+   "source": "https://fr.wikipedia.org/wiki/Fraternité_Matin"
+  }
+ ]
+}

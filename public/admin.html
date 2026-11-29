@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administration — Ivoire Quiz</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { padding: 26px 14px 40px; }
+  .admin { width: min(980px, 100%); margin: 0 auto; display: grid; gap: 16px; }
+  .chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  .chiffre-carte { background: #FFFDF7; border-radius: 14px; padding: 14px 16px; box-shadow: var(--ombre); }
+  .chiffre-carte b { display: block; font: 800 34px var(--titre); color: var(--vert); }
+  .chiffre-carte.cle b { color: var(--orange); }
+  .chiffre-carte span { font-size: 14px; color: var(--gris); }
+  .progres { height: 14px; border-radius: 7px; background: rgba(14,77,58,.12); overflow: hidden; }
+  .progres div { height: 100%; background: var(--orange); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 7px 8px; border-bottom: 1px solid rgba(14,77,58,.12); text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  .liste { max-height: 320px; overflow: auto; font-size: 14px; }
+  .liste li { margin-bottom: 6px; }
+  .rangee { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .rangee input[type=file] { flex: 1; min-width: 220px; }
+  code { background: var(--ivoire-2); padding: 1px 5px; border-radius: 5px; }
+</style>
+</head>
+<body>
+<div class="pagne pagne-haut"></div>
+<div class="admin">
+  <div class="carte large" style="width:100%">
+    <h1 style="font-size:34px">Ivoire <span>Quiz</span> — administration</h1>
+    <p class="accroche">Suivi de la banque de questions, import par lots et contrôle qualité.</p>
+    <div class="rangee"><input id="mdp" type="password" placeholder="Mot de passe administrateur" style="max-width:320px"><button id="btnEntrer">Afficher</button></div>
+    <p class="erreur" id="erreur"></p>
+  </div>
+
+  <section id="contenu" class="cache" style="display:grid;gap:16px">
+    <div class="chiffres">
+      <div class="chiffre-carte cle"><b id="nJouables">0</b><span>questions validées et jouables</span></div>
+      <div class="chiffre-carte"><b id="nObjectif">10 000</b><span>objectif</span></div>
+      <div class="chiffre-carte"><b id="nRestant">0</b><span>restent à produire</span></div>
+      <div class="chiffre-carte"><b id="nImportees">0</b><span>questions importées</span></div>
+      <div class="chiffre-carte"><b id="nRejetees">0</b><span>rejetées au contrôle</span></div>
+    </div>
+    <div class="carte large" style="width:100%">
+      <h3>Progression vers l'objectif</h3>
+      <div class="progres"><div id="barre"></div></div>
+      <p class="petit" id="txtProgres"></p>
+    </div>
+
+    <div class="carte large" style="width:100%">
+      <h3>Répartition des questions jouables</h3>
+      <table><thead><tr><th>Thème</th><th>Facile</th><th>Moyen</th><th>Difficile</th><th>Total</th></tr></thead><tbody id="tabThemes"></tbody></table>
+    </div>
+
+    <div class="carte large" style="width:100%">
+      <h3>Lots importés</h3>
+      <table><thead><tr><th>Lot</th><th>Questions</th><th>Jouables</th><th>Rejetées</th></tr></thead><tbody id="tabLots"></tbody></table>
+    </div>
+
+    <div class="carte large" style="width:100%">
+      <h3>Importer un lot</h3>
+      <p class="petit">Formats acceptés : JSON (<code>{"questions":[…]}</code>) ou CSV séparé par des points-virgules. <a href="/modele-lot.csv">Télécharger le modèle CSV</a>.
+      Chaque question est contrôlée : champs obligatoires, quatre propositions distinctes, une seule bonne réponse, longueur lisible en 10 secondes, source, doublons et reformulations par rapport à toute la banque.</p>
+      <div class="rangee"><input id="fichier" type="file" accept=".json,.csv"><input id="nomLot" placeholder="Nom du lot (facultatif)" style="max-width:220px"></div>
+      <div class="rangee" style="margin-top:10px"><button id="btnSimuler">Contrôler sans importer</button><button id="btnImporter" class="action" style="padding:11px 16px;font-size:16px">Importer le lot</button></div>
+      <div id="resImport" class="liste" style="margin-top:10px"></div>
+    </div>
+
+    <div class="carte large" style="width:100%">
+      <h3>Vérification des sources</h3>
+      <p class="petit">Teste chaque lien de source depuis le serveur. Les questions dont la source renvoie « introuvable » (404/410) sont retirées du jeu.</p>
+      <p id="etatSources" class="petit"></p>
+      <button id="btnSources">Lancer la vérification</button>
+    </div>
+
+    <div class="carte large" style="width:100%">
+      <h3>Questions rejetées</h3>
+      <ul id="listeRejets" class="liste"></ul>
+      <h3>Avertissements à relire</h3>
+      <ul id="listeAvert" class="liste"></ul>
+      <button id="btnRapport">Télécharger le rapport complet (JSON)</button>
+    </div>
+  </section>
+</div>
+<div class="pagne pagne-bas"></div>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const nb = (n) => Number(n).toLocaleString('fr-FR');
+  const esc = (t) => String(t == null ? '' : t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  let mdp = sessionStorage.getItem('iq_admin') || '', dernier = null;
+  async function api(chemin, corps) {
+    const r = await fetch('/api/admin/' + chemin, { method: corps ? 'POST' : 'GET', headers: { 'x-admin': mdp, 'content-type': 'application/json' }, body: corps ? JSON.stringify(corps) : undefined });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.erreur || 'Erreur ' + r.status);
+    return j;
+  }
+  async function charger() {
+    try {
+      const d = await api('rapport'); dernier = d; $('erreur').textContent = '';
+      sessionStorage.setItem('iq_admin', mdp);
+      $('contenu').classList.remove('cache');
+      const r = d.rapport;
+      $('nJouables').textContent = nb(r.jouables); $('nObjectif').textContent = nb(r.objectif); $('nRestant').textContent = nb(r.restant);
+      $('nImportees').textContent = nb(r.importees); $('nRejetees').textContent = nb(r.rejetees);
+      const pct = Math.min(100, (100 * r.jouables) / r.objectif);
+      $('barre').style.width = pct + '%';
+      $('txtProgres').textContent = `${pct.toFixed(1).replace('.', ',')} % de l'objectif — dernier contrôle le ${new Date(r.genere).toLocaleString('fr-FR')}.`;
+      $('tabThemes').innerHTML = Object.entries(r.parTheme).map(([k, v]) => `<tr><td>${esc(d.themes[k])}</td><td>${v[1]}</td><td>${v[2]}</td><td>${v[3]}</td><td><b>${v.total}</b></td></tr>`).join('')
+        + `<tr><td><b>Total</b></td><td>${r.parDifficulte[1]}</td><td>${r.parDifficulte[2]}</td><td>${r.parDifficulte[3]}</td><td><b>${r.jouables}</b></td></tr>`;
+      $('tabLots').innerHTML = Object.entries(r.parLot).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.total}</td><td>${v.jouables}</td><td>${v.rejetees}</td></tr>`).join('') || '<tr><td colspan="4">Aucun lot.</td></tr>';
+      $('listeRejets').innerHTML = r.listeRejetees.slice(0, 300).map((x) => `<li><b>${esc(x.id)}</b> (${esc(x.lot)}) — ${esc(x.raisons.join(' ; '))}<br><span class="petit">${esc(x.question)}</span></li>`).join('') || '<li>Aucune question rejetée.</li>';
+      $('listeAvert').innerHTML = r.avertissements.slice(0, 300).map((x) => `<li><b>${esc(x.id)}</b> — ${esc(x.remarques.join(' ; '))}<br><span class="petit">${esc(x.question)}</span></li>`).join('') || '<li>Aucun avertissement.</li>';
+      const s = d.sources;
+      $('etatSources').textContent = d.verification && !d.verification.fini ? `Vérification en cours : ${d.verification.fait}/${d.verification.total} liens…`
+        : s ? `Dernière vérification le ${new Date(s.verifie).toLocaleString('fr-FR')} : ${s.ok} lien(s) valide(s), ${s.ko} introuvable(s), ${s.incertains} incertain(s) sur ${s.total}.` : 'Les sources n\'ont pas encore été vérifiées sur ce serveur.';
+      const lecture = d.droit !== 'complet';
+      ['btnImporter', 'btnSimuler', 'btnSources'].forEach((b) => ($(b).disabled = lecture));
+      if (lecture) $('resImport').innerHTML = '<p class="petit">Mode lecture seule : définissez la variable <code>ADMIN_MOT_DE_PASSE</code> sur le serveur pour activer l\'import et la vérification des sources.</p>';
+      if (d.verification && !d.verification.fini) setTimeout(charger, 2000);
+    } catch (e) { $('erreur').textContent = e.message; }
+  }
+  async function importer(simulation) {
+    const f = $('fichier').files[0];
+    if (!f) { $('resImport').textContent = 'Choisissez d\'abord un fichier.'; return; }
+    $('resImport').textContent = 'Contrôle en cours…';
+    try {
+      const contenu = await f.text();
+      const r = await api('importer', { contenu, nomFichier: f.name, nom: $('nomLot').value, simulation });
+      $('resImport').innerHTML = `<p><b>${simulation ? 'Contrôle' : 'Import'} du lot ${esc(r.nom)} :</b> ${r.acceptees} question(s) ${simulation ? 'acceptables' : 'importées'}, ${r.rejetees.length} rejetée(s). `
+        + `Banque ${simulation ? 'après import' : 'actuelle'} : ${nb(r.jouables)} questions jouables.</p><ul>` + r.rejetees.map((x) => `<li><b>${esc(x.id)}</b> — ${esc(x.raisons.join(' ; '))}</li>`).join('') + '</ul>';
+      if (!simulation) charger();
+    } catch (e) { $('resImport').textContent = e.message; }
+  }
+  $('btnEntrer').onclick = () => { mdp = $('mdp').value; charger(); };
+  $('mdp').onkeydown = (e) => { if (e.key === 'Enter') { mdp = $('mdp').value; charger(); } };
+  $('btnSimuler').onclick = () => importer(true);
+  $('btnImporter').onclick = () => importer(false);
+  $('btnSources').onclick = async () => { try { await api('verifier-sources', {}); charger(); } catch (e) { $('etatSources').textContent = e.message; } };
+  $('btnRapport').onclick = () => { const b = new Blob([JSON.stringify(dernier && dernier.rapport, null, 1)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'rapport-banque-ivoire-quiz.json'; a.click(); };
+  charger();
+})();
+</script>
+</body>
+</html>

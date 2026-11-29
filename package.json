@@ -1,0 +1,23 @@
+{
+  "name": "ivoire-quiz",
+  "version": "1.0.0",
+  "description": "Quiz multijoueur en direct sur la culture ivoirienne",
+  "main": "server.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "valider": "node outils/valider.js",
+    "importer": "node outils/importer.js",
+    "verifier-sources": "node outils/verifier-sources.js",
+    "test": "python3 tests/e2e.py"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
